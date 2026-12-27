@@ -16,7 +16,7 @@ const $=id=>document.getElementById(id), TXT={
    linux:["Como abrir no Linux","Extrai o ficheiro, abre a pasta CinderCrypt e depois o CinderCrypt.x86_64. Se não arrancar, permite nas propriedades do ficheiro que ele seja executado como programa."],
    mac:["Se o Mac bloquear o jogo","Acontece porque a Apple não verificou o jogo. Move-o primeiro para as Aplicações. Tenta abri-lo uma vez, vai a Definições do Sistema, Privacidade e Segurança, e escolhe «Abrir na mesma»."],
    android:["Se o Android pedir permissão","Pede-a porque o jogo não vem da Play Store. Autoriza o teu browser a instalar aplicações e volta a abrir o ficheiro."]}}};
-const SYS={windows:{n:"Windows",en:"Windows, 64-bit",pt:"Windows, 64 bits"},linux:{n:"Linux",en:"Linux, 64-bit, with OpenGL 3.3",pt:"Linux, 64 bits, com OpenGL 3.3"},mac:{n:"Mac",en:"macOS 10.12 or later on Intel, macOS 11 or later on Apple chips",pt:"macOS 10.12 ou posterior em Intel, macOS 11 ou posterior em chips Apple"},android:{n:"Android",en:"Android",pt:"Android"},iphone:{n:"iPhone",en:"iPhone and iPad",pt:"iPhone e iPad"}};
+const SYS={windows:{n:"Windows",en:"Windows, 64-bit",pt:"Windows, 64 bits"},linux:{n:"Linux",en:"Linux, 64-bit, with OpenGL 3.3",pt:"Linux, 64 bits, com OpenGL 3.3"},mac:{n:"Mac",en:"macOS 10.12 or later on Intel, macOS 11 or later on Apple chips",pt:"macOS 10.12 ou posterior em Intel, macOS 11 ou posterior em chips Apple"},android:{n:"Android",en:"Android 7.0 or later, phones and tablets with an ARM processor, held sideways",pt:"Android 7.0 ou posterior, telemóveis e tablets com processador ARM, na horizontal"},iphone:{n:"iPhone",en:"iPhone and iPad",pt:"iPhone e iPad"}};
 // The visitor's own system comes preselected, and Windows when it is unknown. iPadOS presents itself as a Mac with a touch screen.
 const ua=navigator.userAgent, mine=/Android/.test(ua)?"android":/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1)?"iphone":/Macintosh/.test(ua)?"mac":/Linux/.test(ua)?"linux":"windows";
 let sys=mine;
@@ -34,23 +34,43 @@ for(const e of document.querySelectorAll("[data-pt]")) e.dataset.en=e.textConten
 for(const e of document.querySelectorAll("[data-pt-label]")) e.dataset.enLabel=e.getAttribute("aria-label");
 for(const e of document.querySelectorAll("[data-pt-href]")) e.dataset.enHref=e.getAttribute("href");
 
+// Nothing may move when the system changes or a download runs: every text that could take a place also lies there unseen, so the place always has the size of the largest.
+const picks=()=>latest?Object.keys(SYS).filter(id=>id===mine||latest.systems.some(f=>f.id===id)):[sys];
+const find=id=>latest&&latest.systems.find(f=>f.id===id);
+const ghost=e=>{e.classList.add("ghost");e.setAttribute("aria-hidden","true");return e};
+const box=(...kids)=>{const d=el("div");d.append(...kids);return d};
+const idle=(T,f)=>!latest?"":!f?T.other:$("meta").dataset.short!=null?latest.version:T.meta(latest,f);
+const label=id=>latest&&!find(id)?TXT[lang].none(SYS[id].n):TXT[lang].get(SYS[id].n);
+const help=(T,id)=>{const f=find(id), w=T.open[id]; if(!f||!w) return [el("h2",T.none(SYS[id].n)),el("p",T.other)];
+  const all=[el("h2",w[0]),el("p",w[1])];
+  // The report belongs to this exact file, so its address is the file's own SHA-256.
+  if(f.scan){ const [t,l]=T.scan(f.scan), p=el("p",t,"scan"), a=el("a",l); a.href="https://www.virustotal.com/gui/file/"+f.sha256; a.target="_blank"; a.rel="noopener"; p.append(" ",a); all.push(p) }
+  return all};
+const facts=(T,id)=>{const f=find(id), d=el("dl",null,"facts"); d.append(...T.facts(latest,f||{id}).slice(0,f?undefined:4).flatMap(([k,x])=>[el("dt",k),el("dd",x)])); return d};
+function hold(){
+  const T=TXT[lang], all=[];
+  for(const id of picks()){
+    const f=find(id), w=T.open[id], line=(t,bar,link)=>all.push(ghost(box(...(bar?[el("progress")]:[]),el("p",t,"meta"),...(f&&f.experimental?[el("p",T.trial,"trial")]:[]),...(link&&w&&$("help")?[el("a",w[0],"help")]:[]))));
+    line(idle(T,f)); if(!f) continue;
+    if(f.packed){ line(T.busy(100),true); line(T.unpack,true); line(T.done,false,true); line(T.fail); line(T.old) } else line(T.started,false,true);
+  }
+  for(const g of $("state").querySelectorAll(".ghost")) g.remove();
+  $("state").append(...all);
+}
 function status(){
-  const T=TXT[lang], v=latest, f=file(), m=$("meta"), name=SYS[sys].n;
-  if(m) m.textContent = say ? say(T) : !v ? "" : !f ? T.other : m.dataset.short!=null ? v.version : T.meta(v,f);
-  if(m) for(const id of ["get","get2"]) if($(id)){ $(id).textContent=v&&!f?T.none(name):T.get(name); $(id).disabled=busy||!!(v&&!f); }
+  const T=TXT[lang], v=latest, f=file(), m=$("meta");
+  if(m) m.textContent = say ? say(T) : idle(T,f);
+  if(m) for(const id of ["get","get2"]) if($(id)){ $(id).replaceChildren(el("span",label(sys)),...picks().map(s=>{const g=ghost(el("i"));g.dataset.text=label(s);return g})); $(id).disabled=busy||!!(v&&!f); }
   if($("trial")){ $("trial").hidden=!(f&&f.experimental); $("trial").textContent=T.trial }
   $("by").hidden=!(v&&v.author); if(v&&v.author) $("by").textContent=T.by(v.author);
   if(v&&$("systems")) $("systems").hidden=mine==="windows"&&v.systems.length<2;
-  if(v&&$("systems")) $("systems").replaceChildren(...Object.keys(SYS).filter(id=>id===mine||v.systems.some(f=>f.id===id)).map(id=>{
-    const b=el("button",SYS[id].n); b.type="button"; if((v.systems.find(f=>f.id===id)||{}).experimental) b.append(el("small",T.exp)); b.setAttribute("aria-pressed",id===sys); b.disabled=busy;
+  if(v&&$("systems")) $("systems").replaceChildren(...picks().map(id=>{
+    const b=el("button",SYS[id].n); b.type="button"; if((find(id)||{}).experimental) b.append(el("small",T.exp)); b.setAttribute("aria-pressed",id===sys); b.disabled=busy;
     b.onclick=()=>{sys=id;say=null;if($("help")) $("help").hidden=true;status();$("systems").querySelector("[aria-pressed=true]").focus()}; return b}));
   const w=T.open[sys];
-  if($("warning")){ $("warning").hidden=!w; if(w) $("warning").replaceChildren(el("h2",w[0]),el("p",w[1]));
-    // The report belongs to this exact file, so its address is the file's own SHA-256.
-    if(w&&f&&f.scan){ const [t,l]=T.scan(f.scan), p=el("p",t,"scan"), a=el("a",l); a.href="https://www.virustotal.com/gui/file/"+f.sha256; a.target="_blank"; a.rel="noopener"; p.append(" ",a); $("warning").append(p) } }
+  if(v&&$("warning")){ $("warning").hidden=false; $("warning").replaceChildren(box(...help(T,sys)),...picks().map(id=>ghost(box(...help(T,id))))) }
   if($("help")&&w) $("help").textContent=w[0];
-  if($("details")) $("details").hidden=!f;
-  if(f&&$("facts")) $("facts").replaceChildren(...T.facts(v,f).flatMap(([k,x])=>[el("dt",k),el("dd",x)]));
+  if(v&&$("facts")) $("facts").replaceChildren(facts(T,sys),...picks().map(id=>ghost(facts(T,id))));
 }
 const changes=v=>{const body=el("div",null,"body");for(const g of v.groups){const c=el("div"),u=el("ul");u.append(...g[lang].map(x=>el("li",x)));c.append(el("h3",g.h[lang]),u);body.append(c)}return body};
 const news=v=>{const g=el("div",null,"news");g.append(...(v.highlights||[]).map(c=>{
@@ -74,6 +94,7 @@ function setLang(l){
   for(const e of document.querySelectorAll("[data-pt-label]")) e.setAttribute("aria-label",l==="pt"?e.dataset.ptLabel:e.dataset.enLabel);
   $("en").setAttribute("aria-pressed",l==="en"); $("pt").setAttribute("aria-pressed",l==="pt");
   for(const e of document.querySelectorAll("[data-pt-href]")) e.href=l==="pt"?e.dataset.ptHref:e.dataset.enHref;
+  if($("state")) hold();
   status(); drawNotes();
 }
 for(const l of ["en","pt"]) $(l).onclick=()=>{store.set(l);setLang(l)};
@@ -81,14 +102,14 @@ const saved=store.get(), first=(navigator.languages&&navigator.languages[0]||nav
 setLang(saved==="en"||saved==="pt"?saved:first.startsWith("pt")?"pt":"en");
 
 const json=async f=>{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw new Error(f+" "+r.status);return r.json()};
-json("version.json").then(v=>{latest=v;status()}).catch(()=>{});
+json("version.json").then(v=>{latest=v;if($("state")) hold();status()}).catch(()=>{});
 if($("latest")||$("older")) json("patch-notes.json").then(n=>{notes=n;drawNotes()}).catch(()=>{notes=false;drawNotes()});
 
 // GitHub keeps no file over 100 MB, so the game is stored compressed and becomes a plain .exe again here.
 async function download(){
   const f=file(); if(busy||(latest&&!f)) return;
-  const show=t=>{say=t;status()}, bar=$("bar"), save=(href,name)=>{const a=el("a");a.href=href;a.download=name;document.body.append(a);a.click();a.remove()}, help=()=>{if($("help")) $("help").hidden=!TXT[lang].open[sys]};
-  if(f&&!f.packed){ save(f.file+"?v="+latest.build,f.name); show(t=>t.started); help(); return }
+  const show=t=>{say=t;status()}, bar=$("bar"), save=(href,name)=>{const a=el("a");a.href=href;a.download=name;document.body.append(a);a.click();a.remove()}, tip=()=>{if($("help")) $("help").hidden=!TXT[lang].open[sys]};
+  if(f&&!f.packed){ save(f.file+"?v="+latest.build,f.name); show(t=>t.started); tip(); return }
   busy=true;
   try{
     if(!("DecompressionStream" in window)){show(t=>t.old);return}
@@ -101,7 +122,7 @@ async function download(){
     const hash=[...new Uint8Array(await crypto.subtle.digest("SHA-256",data))].map(b=>b.toString(16).padStart(2,"0")).join("");
     if(hash!==v.sha256) throw new Error("The file does not match");
     const url=URL.createObjectURL(new Blob([data],{type:"application/octet-stream"})); save(url,v.name); setTimeout(()=>URL.revokeObjectURL(url),60000);
-    show(t=>t.done); help();
+    show(t=>t.done); tip();
   }catch(e){console.error(e);show(t=>t.fail)}
   finally{busy=false;bar.hidden=true;status()}
 }
