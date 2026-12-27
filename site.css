@@ -87,6 +87,9 @@ dt{color:var(--dim)}
 .warn h2{font-size:30px}
 .warn p{color:var(--dim);margin-top:8px}
 .changes{background:var(--stone)}
+.help{display:inline-block;margin-top:10px}
+figure{margin:0}
+figcaption{margin-top:12px}
 #latest .body{padding-block:32px 0}
 #older .v:first-child{margin-top:0}
 .facts{grid-template-columns:minmax(150px,auto) 1fr;gap:0;margin-top:28px;max-width:860px}

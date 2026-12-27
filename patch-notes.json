@@ -74,6 +74,28 @@
           "Só compras quando assim o decides: com E, com X no comando ou com um clique do rato. Pisar um artigo já não te leva o ouro."
         ]
       }
+    ],
+    "clips": [
+      {
+        "file": "garden",
+        "en": "The Rotgarden, where swollen caps burst when you come near.",
+        "pt": "O Jardim Pútrido, onde os cogumelos inchados rebentam à tua passagem."
+      },
+      {
+        "file": "frost",
+        "en": "The Frozen Vault, where you slide on the bare ice.",
+        "pt": "A Câmara Gelada, onde os teus pés deslizam sobre o gelo nu."
+      },
+      {
+        "file": "map",
+        "en": "Travel from the map to any cleared room.",
+        "pt": "Viaja pelo mapa até qualquer sala já conquistada."
+      },
+      {
+        "file": "lumen",
+        "en": "Lumen’s new ability, Lantern Barrage.",
+        "pt": "A nova habilidade do Lumen, Chuva da Lanterna."
+      }
     ]
   },
   {
