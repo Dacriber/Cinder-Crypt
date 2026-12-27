@@ -25,6 +25,36 @@
         "of": 68,
         "malwarebytes": false
       }
+    },
+    {
+      "id": "linux",
+      "name": "CinderCrypt-Linux.tar.gz",
+      "file": "download/CinderCrypt-Linux.tar.gz",
+      "packed": false,
+      "download_size": 39980319,
+      "size": 84934223,
+      "sha256": "071e9044f9b0800ed98c92b7599bc94d03f06773d6c589da28d61cd943977dec",
+      "scan": {
+        "found": 0,
+        "of": 60,
+        "malwarebytes": false
+      },
+      "experimental": true
+    },
+    {
+      "id": "mac",
+      "name": "CinderCrypt-Mac.zip",
+      "file": "download/CinderCrypt-Mac.zip",
+      "packed": false,
+      "download_size": 75250908,
+      "size": 199455110,
+      "sha256": "cd59709d337ba2fba4719f8e7c95ce3c1e7cd752692678a5ccc997b2d853d083",
+      "scan": {
+        "found": 0,
+        "of": 65,
+        "malwarebytes": false
+      },
+      "experimental": true
     }
   ]
 }
