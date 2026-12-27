@@ -96,7 +96,7 @@
         ],
         "pt": [
           "Os quatro heróis têm novas animações de ataque e de habilidade, em todos os trajes.",
-          "Cada inimigo e cada boss caminha, arma o golpe, fere e tomba à sua maneira, para que lhes leias a intenção a tempo."
+          "Cada inimigo e cada mestre da cripta caminha, arma o golpe, fere e tomba à sua maneira, para que lhes leias a intenção a tempo."
         ]
       },
       {
@@ -108,7 +108,7 @@
           "Floors are laid stone by stone and look different in every room, arena and boss lair."
         ],
         "pt": [
-          "O chão foi assente pedra a pedra e difere em cada sala, arena e covil de boss."
+          "O chão foi assente pedra a pedra e difere em cada sala, arena e covil de mestre."
         ]
       },
       {
@@ -173,7 +173,7 @@
       {
         "h": {
           "en": "Bosses and foes",
-          "pt": "Bosses e inimigos"
+          "pt": "Mestres da cripta e inimigos"
         },
         "en": [
           "73 new enemy looks, mixed at random.",
@@ -183,7 +183,7 @@
         ],
         "pt": [
           "73 novas figuras para os inimigos, misturadas ao sabor do acaso.",
-          "Os bosses surgem com novo semblante.",
+          "Os mestres da cripta surgem com novo semblante.",
           "O Ceifeiro Pálido trava um combate novo, todo ele em torno da sua gadanha.",
           "O vestido da Matrona do Lodo denuncia o próximo ataque. Com menos de metade da vida, desfere dois de uma só vez."
         ]
@@ -199,9 +199,9 @@
           "Each boss announces itself with its own sound, and each zone has its own death sounds."
         ],
         "pt": [
-          "Uma banda sonora orquestral de 12 temas, que muda entre a exploração, o combate e os bosses.",
+          "Uma banda sonora orquestral de 12 temas, que muda entre a exploração, o combate e os mestres da cripta.",
           "Novos sons para cada arma, para a esquiva, para as feridas e para os menus.",
-          "Cada boss anuncia a sua chegada com voz própria, e em cada zona a morte soa de outra maneira."
+          "Cada mestre da cripta anuncia a sua chegada com voz própria, e em cada zona a morte soa de outra maneira."
         ]
       },
       {
@@ -247,11 +247,11 @@
           "Bestiary, records per hero, keyboard, mouse and gamepad controls, and vibration."
         ],
         "pt": [
-          "Dois modos: a Descida, masmorra de salas, lojas e bosses, e a Última Luz, onde resistes a rondas sem fim.",
+          "Dois modos: a Descida, masmorra de salas, lojas e mestres da cripta, e a Última Luz, onde resistes a rondas sem fim.",
           "Quatro heróis, cada um com a sua arma, habilidade e poderes: Lumen, Brakka, Mirela e Aldric.",
-          "Seis bosses, cada qual com a sua arena, os seus perigos e a sua entrada.",
+          "Seis mestres da cripta, cada qual com a sua arena, os seus perigos e a sua entrada.",
           "Poderes que se acumulam sem limite.",
-          "As Brasas de Alma, que só os bosses largam, compram melhorias permanentes e trajes na Loja das Almas.",
+          "As Brasas de Alma, que só os mestres da cripta largam, compram melhorias permanentes e trajes na Loja das Almas.",
           "Jornada Diária: a mesma cripta para todos, nova a cada dia.",
           "Acasos do caminho: altares amaldiçoados, prisioneiros enjaulados e baús suspeitos.",
           "Bestiário, registos por herói, controlo por teclado, rato e comando, e vibração."
