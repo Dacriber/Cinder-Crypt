@@ -22,10 +22,12 @@
 <div class="lang" role="group" aria-label="Language" data-pt-label="Língua"><button id="en" type="button" lang="en" aria-label="English">EN</button><button id="pt" type="button" lang="pt-PT" aria-label="Português">PT</button></div></nav>
 <div class="pagehead in release"><div>
 <h1 id="version">&nbsp;</h1><p class="name" id="name"></p>
-<div class="downloads"><button class="get" id="get" type="button" data-pt="Descarregar para Windows">Download for Windows</button></div>
+<div class="downloads"><div class="systems" id="systems" role="group" aria-label="System" data-pt-label="Sistema"></div>
+<button class="get" id="get" type="button">Download</button></div>
 <progress id="bar" max="1" value="0" hidden aria-label="Download progress" data-pt-label="Progresso do download"></progress>
-<p class="meta" id="meta" role="status"></p><noscript><p class="lead">This page needs JavaScript. / Esta página precisa de JavaScript.</p></noscript></div>
-<aside class="warn" id="warning"><h2 data-pt="Se o Windows mostrar um aviso">If Windows shows a warning</h2><p data-pt="Surge porque o jogo não traz assinatura digital. Escolhe «Mais informações» e depois «Executar mesmo assim».">It appears because the game carries no digital signature. Choose “More info”, then “Run anyway”.</p></aside>
+<p class="meta" id="meta" role="status"></p>
+<p class="trial" id="trial" hidden></p><noscript><p class="lead">This page needs JavaScript. / Esta página precisa de JavaScript.</p></noscript></div>
+<aside class="warn" id="warning" hidden></aside>
 </div>
 </header>
 <main>

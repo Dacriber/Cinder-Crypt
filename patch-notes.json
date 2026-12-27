@@ -1,5 +1,181 @@
 [
   {
+    "build": 5,
+    "version": "Beta 0.1",
+    "date": "2026-12-27",
+    "title": {
+      "en": "The Ferryman's debt",
+      "pt": "A dívida do Barqueiro"
+    },
+    "groups": [
+      {
+        "h": {
+          "en": "Descent",
+          "pt": "Descida"
+        },
+        "en": [
+          "The order of the zones changes every run. After floor 6 they return as deep versions, with new names, new colours and stronger hazards.",
+          "Four new foes: Rot Sower and Thorncaller in The Rotgarden, Rime Skater and Shardcaster in The Frozen Vault. Each has four attacks, all marked on the floor before they hurt.",
+          "Lava, ice pools and puddles are redrawn and move, and they lie in different places every run.",
+          "Foes burn in lava, run from it when it bubbles, and slide on ice. Lava now bubbles and erupts with sound.",
+          "Eight new mini-bosses, four in The Rotgarden and four in The Frozen Vault, taking turns between runs. After floor 6, mini-bosses can join two attacks into one.",
+          "Every mini-boss now makes an entrance with its name and its own sound, and guards a relic of its own.",
+          "Beat a mini-boss and the Bestiary shows the names of its attacks.",
+          "Every boss carries a title of its own on the entrance card.",
+          "Harder floor rules now pay better: more coins and better chests."
+        ],
+        "pt": [
+          "A ordem das zonas muda a cada jornada. Passado o sexto andar, regressam mais fundas, com outros nomes, outras cores e perigos maiores.",
+          "Quatro novos inimigos: o Semeador da Podridão e o Invocador de Espinhos no Jardim Pútrido, o Patinador da Geada e o Lançador de Estilhaços na Câmara Gelada. Cada um domina quatro ataques, todos marcados no chão antes de ferirem.",
+          "A lava, os lagos de gelo e as poças foram redesenhados e ganharam movimento, e mudam de lugar a cada jornada.",
+          "Os inimigos ardem na lava, fogem dela quando borbulha e deslizam no gelo. A lava borbulha e irrompe agora com som.",
+          "Oito novos guardiões da cripta, quatro no Jardim Pútrido e quatro na Câmara Gelada, que se revezam a cada jornada. Passado o sexto andar, os guardiões podem unir dois ataques num só.",
+          "Cada guardião anuncia-se agora com o seu nome e o seu próprio som, e guarda uma relíquia só sua.",
+          "Vence um guardião e o Bestiário revelará os nomes dos seus ataques.",
+          "Cada mestre da cripta ostenta o seu título na carta de entrada.",
+          "As leis mais duras pagam agora melhor: mais moedas e baús mais ricos."
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ferryman",
+          "pt": "O Barqueiro"
+        },
+        "en": [
+          "You can fight the shopkeeper. Win and his whole stall is free, but later shops hold a single item at double price, and his ghost may come looking for you.",
+          "He has three looks, one per run, each with his own oar and boat.",
+          "His stall is dressed to match: his boat, his rug and his wares, and he waits with the oar in hand.",
+          "Each stall has its own quiet sound: calm water, distant lava, or chains and coins.",
+          "Beat him and his ghost in the same run to unlock the Ferryman's Heir skins for all four heroes.",
+          "The Heir's lantern and weapons take the look of the last Ferryman you beat."
+        ],
+        "pt": [
+          "Podes desafiar o Barqueiro. Se venceres, toda a banca é tua; mas as lojas seguintes guardam um só artigo, pelo dobro do preço, e o seu fantasma pode vir à tua procura.",
+          "Tem três rostos, um por jornada, cada qual com o seu remo e a sua barca.",
+          "A banca veste-se à sua imagem, com a barca, o tapete e as mercadorias, e ele aguarda de remo na mão.",
+          "Cada banca tem o seu murmúrio: água mansa, lava ao longe, ou correntes e moedas.",
+          "Vence-o a ele e ao seu fantasma na mesma jornada, e os quatro heróis herdarão o traje Herdeiro do Barqueiro.",
+          "A lanterna e as armas do Herdeiro tomam o aspeto do último Barqueiro que venceste."
+        ]
+      },
+      {
+        "h": {
+          "en": "Shop",
+          "pt": "Loja"
+        },
+        "en": [
+          "Reserve an item to buy it later, from any room. It follows you to the next floor at a higher price.",
+          "Items you cannot afford are dimmed, and the click that buys no longer attacks."
+        ],
+        "pt": [
+          "Reserva um artigo e compra-o mais tarde, de qualquer sala. Segue-te até ao andar seguinte, por preço mais alto.",
+          "O que as tuas moedas não alcançam surge esbatido, e o clique que compra já não ataca."
+        ]
+      },
+      {
+        "h": {
+          "en": "Powers",
+          "pt": "Poderes"
+        },
+        "en": [
+          "Fire spreads from foe to foe, and those it kills crumble to ash.",
+          "Water puts fire out, and lightning hurts wet foes 50% more.",
+          "New effects for Cinder Nova, Storm Shards and Thorned Aegis, with new sounds."
+        ],
+        "pt": [
+          "O fogo salta de inimigo em inimigo, e quem nele perece desfaz-se em cinza.",
+          "A água apaga o fogo, e o relâmpago fere os inimigos molhados com mais 50% de dano.",
+          "Nova de Cinzas, Lâminas da Tormenta e Égide de Espinhos têm novo aspeto e novos sons."
+        ]
+      },
+      {
+        "h": {
+          "en": "Map",
+          "pt": "Mapa"
+        },
+        "en": [
+          "Heroes and pets now leave and arrive in a beam of light when they travel, and cannot attack until they land.",
+          "Smaller icons on the minimap, with your hero's head in the current room."
+        ],
+        "pt": [
+          "Ao viajar, heróis e companheiros partem e chegam num feixe de luz, e não atacam antes de pousar.",
+          "Sinais mais pequenos no minimapa, com a cabeça do teu herói na sala onde estás."
+        ]
+      },
+      {
+        "h": {
+          "en": "Balance",
+          "pt": "Equilíbrio"
+        },
+        "en": [
+          "Foes drop fewer coins, hearts and experience, and each level costs more than the last.",
+          "Prisoners appear far less often."
+        ],
+        "pt": [
+          "Os inimigos deixam menos moedas, corações e experiência, e cada nível custa mais do que o anterior.",
+          "Os prisioneiros são agora muito mais raros."
+        ]
+      },
+      {
+        "h": {
+          "en": "Menus",
+          "pt": "Menus"
+        },
+        "en": [
+          "New loading screens, each with its own music, when the game opens, when the dungeon loads and when you go down a floor.",
+          "The stairs ask before you go down if you left something behind on the floor.",
+          "The game speaks European Portuguese. It opens in the language of your system, and you can change it in Settings.",
+          "The Build page in the pause menu was redrawn: big icons, with the details of each one beside them.",
+          "The main menu tells you when a newer version is out.",
+          "New Credits page."
+        ],
+        "pt": [
+          "Novos ecrãs de espera, cada qual com a sua música: ao abrir o jogo, ao entrar na masmorra e ao descer de andar.",
+          "As escadas perguntam antes de desceres, se algo ficou para trás no andar.",
+          "O jogo fala agora português de Portugal. Abre na língua do teu sistema, e podes mudá-la nas Definições.",
+          "O Arsenal, no menu de pausa, foi redesenhado: ícones grandes, com os pormenores de cada um ao lado.",
+          "O menu principal avisa-te quando há uma nova versão.",
+          "Nova página de Créditos."
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "clip": "ferry",
+        "title": {
+          "en": "Fight the Ferryman",
+          "pt": "Desafia o Barqueiro"
+        },
+        "text": {
+          "en": "Win and his whole stall is free, but his ghost may come looking for you.",
+          "pt": "Vence, e toda a banca é tua; mas o seu fantasma pode vir à tua procura."
+        }
+      },
+      {
+        "clip": "guardian",
+        "title": {
+          "en": "Eight new mini-bosses",
+          "pt": "Oito novos guardiões da cripta"
+        },
+        "text": {
+          "en": "Four in The Rotgarden and four in The Frozen Vault, each with its own entrance and relic.",
+          "pt": "Quatro no Jardim Pútrido e quatro na Câmara Gelada, cada um com a sua entrada e a sua relíquia."
+        }
+      },
+      {
+        "clip": "lava",
+        "title": {
+          "en": "Push foes into the lava",
+          "pt": "Empurra os inimigos para a lava"
+        },
+        "text": {
+          "en": "It bubbles, erupts and burns them, mini-bosses too, unless they fly.",
+          "pt": "Ela borbulha, irrompe e queima-os, e também aos guardiões, salvo os que voam."
+        }
+      }
+    ]
+  },
+  {
     "build": 4,
     "version": "Alpha 0.4",
     "date": "2026-12-27",
@@ -73,28 +249,6 @@
         "pt": [
           "Só compras quando assim o decides: com E, com X no comando ou com um clique do rato. Pisar um artigo já não te leva o ouro."
         ]
-      }
-    ],
-    "clips": [
-      {
-        "file": "garden",
-        "en": "The Rotgarden, where swollen caps burst when you come near.",
-        "pt": "O Jardim Pútrido, onde os cogumelos inchados rebentam à tua passagem."
-      },
-      {
-        "file": "frost",
-        "en": "The Frozen Vault, where you slide on the bare ice.",
-        "pt": "A Câmara Gelada, onde os teus pés deslizam sobre o gelo nu."
-      },
-      {
-        "file": "map",
-        "en": "Travel from the map to any cleared room.",
-        "pt": "Viaja pelo mapa até qualquer sala já conquistada."
-      },
-      {
-        "file": "lumen",
-        "en": "Lumen’s new ability, Lantern Barrage.",
-        "pt": "A nova habilidade do Lumen, Chuva da Lanterna."
       }
     ]
   },
