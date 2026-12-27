@@ -1,0 +1,262 @@
+[
+  {
+    "build": 4,
+    "version": "Alpha 0.4",
+    "date": "2026-12-27",
+    "title": {
+      "en": "No two floors alike",
+      "pt": "Não há dois andares iguais"
+    },
+    "groups": [
+      {
+        "h": {
+          "en": "Descent",
+          "pt": "Descida"
+        },
+        "en": [
+          "Every floor now has its own zone, with its own pillars, decoration and mix of foes.",
+          "Two new zones. In The Rotgarden, swollen caps burst when you come near and hurt everyone around, foes included. In The Frozen Vault, you slide on the bare ice.",
+          "The map changes shape from floor to floor: a long spine, a ring, wide halls, a cross or branches.",
+          "From floor 2 on, each floor has a rule: The Swarm, Champions' Watch, Gilded Floor, Restless Dead or Forgotten Wing.",
+          "A card names the zone, its danger and its rule as you arrive."
+        ],
+        "pt": [
+          "Cada andar tem agora a sua zona, com pilares, ornamentos e hostes que só a ela pertencem.",
+          "Duas zonas novas se abrem. No Jardim Pútrido, os cogumelos inchados rebentam à tua passagem e ferem todos em redor, inimigos incluídos. Na Câmara Gelada, os teus pés deslizam sobre o gelo nu.",
+          "O mapa muda de forma de andar para andar: longa galeria, anel, salões largos, cruz ou ramos.",
+          "Do segundo andar em diante, cada andar obedece a uma lei: O Enxame, Vigília dos Campeões, Andar Dourado, Mortos Inquietos ou Ala Esquecida.",
+          "À chegada, uma carta anuncia o nome da zona, o seu perigo e a sua lei."
+        ]
+      },
+      {
+        "h": {
+          "en": "Map",
+          "pt": "Mapa"
+        },
+        "en": [
+          "Icons mark altars, prisoners, suspicious chests and mini-bosses, and show the chests and hearts you left behind.",
+          "Once a room is cleared, you can travel straight to any other cleared room by mouse, keyboard or gamepad."
+        ],
+        "pt": [
+          "Sinais assinalam altares, prisioneiros, baús suspeitos e guardiões da cripta, e recordam-te os baús e corações que deixaste para trás.",
+          "Limpa a sala, podes viajar de imediato para qualquer outra já conquistada, com rato, teclado ou comando."
+        ]
+      },
+      {
+        "h": {
+          "en": "Heroes",
+          "pt": "Heróis"
+        },
+        "en": [
+          "Lumen: Lantern Barrage replaces Lantern Flash. For 5 seconds two bows of light shoot alongside you, and the arrows fly further and pierce every foe.",
+          "Lumen: the power Wide Flash is now Endless Quiver, which makes the Barrage longer and stronger.",
+          "Brakka: Grave Slam leaps higher and lands with far more weight.",
+          "Evolutions now change how your weapon, projectiles and hits look.",
+          "Ash Trail and Pyre Walker leave real flames on the ground."
+        ],
+        "pt": [
+          "Lumen: a Chuva da Lanterna toma o lugar do antigo clarão. Durante 5 segundos, dois arcos de luz disparam a teu lado, e as flechas voam mais longe e trespassam todos os inimigos.",
+          "Lumen: a Aljava Sem Fim substitui o poder que alargava o clarão, e torna a Chuva da Lanterna mais longa e mais mortífera.",
+          "Brakka: o Golpe Sepulcral ergue-se mais alto e cai com o peso de uma lápide.",
+          "As evoluções transfiguram a tua arma, os teus projéteis e os teus golpes.",
+          "O Rasto de Cinza e o Andarilho da Pira deixam chamas verdadeiras no chão."
+        ]
+      },
+      {
+        "h": {
+          "en": "Shop",
+          "pt": "Loja"
+        },
+        "en": [
+          "You buy only when you choose to: with E, X on a gamepad or a mouse click. Standing on an item no longer buys it."
+        ],
+        "pt": [
+          "Só compras quando assim o decides: com E, com X no comando ou com um clique do rato. Pisar um artigo já não te leva o ouro."
+        ]
+      }
+    ]
+  },
+  {
+    "build": 3,
+    "version": "Alpha 0.3",
+    "date": "2026-12-27",
+    "title": {
+      "en": "The crypt comes alive",
+      "pt": "A cripta ganha vida"
+    },
+    "groups": [
+      {
+        "h": {
+          "en": "Animations",
+          "pt": "Animações"
+        },
+        "en": [
+          "All four heroes have new attack and ability animations, in every skin.",
+          "Every foe and every boss now walks, winds up, strikes and dies with its own animation, so attacks are easier to read."
+        ],
+        "pt": [
+          "Os quatro heróis têm novas animações de ataque e de habilidade, em todos os trajes.",
+          "Cada inimigo e cada mestre da cripta caminha, arma o golpe, fere e tomba à sua maneira, para que lhes leias a intenção a tempo."
+        ]
+      },
+      {
+        "h": {
+          "en": "Rooms",
+          "pt": "Salas"
+        },
+        "en": [
+          "Floors are laid stone by stone and look different in every room, arena and boss lair."
+        ],
+        "pt": [
+          "O chão foi assente pedra a pedra e difere em cada sala, arena e covil de mestre."
+        ]
+      },
+      {
+        "h": {
+          "en": "Fixes",
+          "pt": "Correções"
+        },
+        "en": [
+          "The walls of a cleared room no longer pull you to the door."
+        ],
+        "pt": [
+          "As paredes de uma sala já limpa deixaram de te arrastar para a porta."
+        ]
+      }
+    ]
+  },
+  {
+    "build": 2,
+    "version": "Alpha 0.2",
+    "date": "2026-12-26",
+    "title": {
+      "en": "Evolutions, relics and a second hero",
+      "pt": "Evoluções, relíquias e um segundo herói"
+    },
+    "groups": [
+      {
+        "h": {
+          "en": "New ways to play",
+          "pt": "Novas formas de jogar"
+        },
+        "en": [
+          "Local co-op for two players on one screen, in Descent and Last Light. A fallen hero can be raised by the other.",
+          "Eight evolutions: join the right two powers and they become something greater.",
+          "Relics that give great strength and always ask a price.",
+          "Five Ember tiers that make each run harder, once you have proved yourself.",
+          "The Ferryman keeps your coins between runs, gives quests and sells his own upgrades."
+        ],
+        "pt": [
+          "Dois jogadores no mesmo ecrã, na Descida e na Última Luz. O herói caído pode ser erguido pelo companheiro.",
+          "Oito evoluções: une os dois poderes certos e deles nascerá algo maior.",
+          "Relíquias que concedem grande força e cobram sempre o seu preço.",
+          "Cinco graus de Brasa que tornam cada jornada mais cruel, depois de provares o teu valor.",
+          "O Barqueiro guarda as tuas moedas entre jornadas, confia-te missões e vende os seus próprios favores."
+        ]
+      },
+      {
+        "h": {
+          "en": "The dungeon",
+          "pt": "A masmorra"
+        },
+        "en": [
+          "New zones: The Flooded Catacombs, The Ember Forge and The Bone Ossuary, each with its own foes and dangers.",
+          "Four mini-bosses and three trials with rare rewards.",
+          "Altars, prisoners and suspicious chests now ask before anything happens, and altars offer a new relic on each visit."
+        ],
+        "pt": [
+          "Novas zonas: As Catacumbas Alagadas, A Forja das Brasas e O Ossário, cada qual com as suas hostes e os seus perigos.",
+          "Quatro guardiões da cripta e três provações de rara recompensa.",
+          "Altares, prisioneiros e baús suspeitos pedem agora o teu consentimento, e cada altar oferece nova relíquia a cada visita."
+        ]
+      },
+      {
+        "h": {
+          "en": "Bosses and foes",
+          "pt": "Mestres da cripta e inimigos"
+        },
+        "en": [
+          "73 new enemy looks, mixed at random.",
+          "New art for the bosses.",
+          "The Pale Reaper has a new fight built around his scythe.",
+          "The Ooze Matron's dress warns you of her next attack. Below half health, she makes two at once."
+        ],
+        "pt": [
+          "73 novas figuras para os inimigos, misturadas ao sabor do acaso.",
+          "Os mestres da cripta surgem com novo semblante.",
+          "O Ceifeiro Pálido trava um combate novo, todo ele em torno da sua gadanha.",
+          "O vestido da Matrona do Lodo denuncia o próximo ataque. Com menos de metade da vida, desfere dois de uma só vez."
+        ]
+      },
+      {
+        "h": {
+          "en": "Sound and music",
+          "pt": "Som e música"
+        },
+        "en": [
+          "An orchestral soundtrack of 12 tracks, which changes between exploring, fighting and bosses.",
+          "New sounds for every weapon, the dodge roll, taking damage and the menus.",
+          "Each boss announces itself with its own sound, and each zone has its own death sounds."
+        ],
+        "pt": [
+          "Uma banda sonora orquestral de 12 temas, que muda entre a exploração, o combate e os mestres da cripta.",
+          "Novos sons para cada arma, para a esquiva, para as feridas e para os menus.",
+          "Cada mestre da cripta anuncia a sua chegada com voz própria, e em cada zona a morte soa de outra maneira."
+        ]
+      },
+      {
+        "h": {
+          "en": "Look and menus",
+          "pt": "Aspeto e menus"
+        },
+        "en": [
+          "One crisp pixel font across the whole game.",
+          "Settings look the same from the main menu and the pause menu.",
+          "A new icon, and a burning skull on the loading screen and on achievements."
+        ],
+        "pt": [
+          "Uma só letra em píxeis, nítida, em todo o jogo.",
+          "As definições têm o mesmo rosto no menu principal e na pausa.",
+          "Um novo ícone, e uma caveira em brasa no ecrã de entrada e nas conquistas."
+        ]
+      }
+    ]
+  },
+  {
+    "build": 1,
+    "version": "Alpha 0.1",
+    "date": "2026-12-15",
+    "title": {
+      "en": "The gate opens",
+      "pt": "O portão abre-se"
+    },
+    "groups": [
+      {
+        "h": {
+          "en": "The first Windows version",
+          "pt": "A primeira versão para Windows"
+        },
+        "en": [
+          "Two modes: Descent, a dungeon of rooms, shops and bosses, and Last Light, where you survive endless rounds.",
+          "Four heroes with their own weapon, ability and powers: Lumen, Brakka, Mirela and Aldric.",
+          "Six bosses, each with its own arena, dangers and entrance.",
+          "Powers that stack without limit.",
+          "Soul Embers, dropped only by bosses, buy permanent upgrades and skins in the Meta Shop.",
+          "Daily Run: the same crypt for everyone, new each day.",
+          "Random events: cursed altars, caged prisoners and suspicious chests.",
+          "Bestiary, records per hero, keyboard, mouse and gamepad controls, and vibration."
+        ],
+        "pt": [
+          "Dois modos: a Descida, masmorra de salas, lojas e mestres da cripta, e a Última Luz, onde resistes a rondas sem fim.",
+          "Quatro heróis, cada um com a sua arma, habilidade e poderes: Lumen, Brakka, Mirela e Aldric.",
+          "Seis mestres da cripta, cada qual com a sua arena, os seus perigos e a sua entrada.",
+          "Poderes que se acumulam sem limite.",
+          "As Brasas de Alma, que só os mestres da cripta largam, compram melhorias permanentes e trajes na Loja das Almas.",
+          "Jornada Diária: a mesma cripta para todos, nova a cada dia.",
+          "Acasos do caminho: altares amaldiçoados, prisioneiros enjaulados e baús suspeitos.",
+          "Bestiário, registos por herói, controlo por teclado, rato e comando, e vibração."
+        ]
+      }
+    ]
+  }
+]

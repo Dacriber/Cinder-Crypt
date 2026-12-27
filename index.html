@@ -1,1 +1,202 @@
-<h1>Test</h1>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cinder Crypt</title>
+<meta name="description" content="A medieval roguelike shooter for Windows. Four heroes, six bosses, powers without limit.">
+<meta property="og:title" content="Cinder Crypt">
+<meta property="og:description" content="A medieval roguelike shooter for Windows. Four heroes, six bosses, powers without limit.">
+<meta property="og:image" content="https://dacriber.github.io/Portfolio/media/share.jpg">
+<meta property="og:url" content="https://dacriber.github.io/Portfolio/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/icon.png">
+<link rel="preload" href="fonts/jersey15.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Jersey 15";src:url(fonts/jersey15.woff2) format("woff2");font-display:swap}
+:root{color-scheme:dark;--bg:#120d12;--deep:#0b070b;--stone:#241a22;--line:#4b3943;--ink:#f1e6d6;--dim:#c4b3a1;--fire:#ff9a3a;--gold:#ffd45a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:21px/1.4 "Jersey 15",ui-monospace,monospace;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ul{margin:0}
+h2{font-size:clamp(38px,5vw,56px);line-height:1;font-weight:400;color:var(--gold)}
+h3{font-size:30px;line-height:1.1;font-weight:400}
+img,video{display:block;max-width:100%;height:auto}
+video{width:100%;aspect-ratio:8/5;object-fit:cover;background:#000}
+a{color:var(--gold)}
+:focus-visible{outline:4px solid var(--gold);outline-offset:4px}
+.in{width:min(1240px,100% - max(32px,8vw));margin-inline:auto}
+.lead{max-width:62ch;color:var(--dim);margin-top:14px}
+section{padding-block:clamp(48px,7vw,96px)}
+
+.top{position:relative;min-height:min(860px,94svh);display:flex;flex-direction:column;background:url(media/hero-wide.png) 72% 50%/cover #120d12;image-rendering:pixelated;isolation:isolate}
+.top::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0b070bf5 0 26%,#0b070bb0 42%,#0b070b00 60%)}
+nav{display:flex;align-items:center;gap:8px 26px;flex-wrap:wrap;padding-block:18px}
+nav a{color:var(--ink);text-decoration:none;padding-block:9px}
+nav a:hover{color:var(--gold)}
+.lang{margin-left:auto;display:flex;background:var(--deep);border:3px solid var(--line)}
+.lang button{font:inherit;color:var(--dim);background:none;border:0;min-width:52px;min-height:44px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--fire);color:#1b0d06}
+.pitch{margin-block:auto;padding-block:24px 56px}
+.pitch>div{max-width:510px}
+.pitch h1 img{width:min(420px,78vw);image-rendering:pixelated}
+.pitch .say{font-size:27px;line-height:1.25;margin-block:26px 24px}
+.get{display:inline-block;font:inherit;font-size:30px;line-height:1.1;color:#1b0d06;background:var(--fire);border:0;padding:16px 28px 18px;cursor:pointer;box-shadow:inset 0 -6px #c2481c,inset 0 6px #ffd45a,0 0 0 4px #1b0d06}
+.get:hover{background:#ffb04f}
+.get:active{box-shadow:inset 0 6px #c2481c,0 0 0 4px #1b0d06}
+.get:disabled{cursor:progress;background:#d98a3f}
+.meta{color:var(--dim);margin-top:16px}
+progress{display:block;width:min(340px,100%);height:18px;margin-top:16px;appearance:none;border:3px solid var(--line);background:var(--deep)}
+progress::-webkit-progress-bar{background:var(--deep)}progress::-webkit-progress-value{background:var(--fire)}progress::-moz-progress-bar{background:var(--fire)}
+[hidden]{display:none!important}
+.warn{margin-top:18px;background:#0b070bd9;border:3px solid var(--line);padding:0 16px}
+.warn summary{cursor:pointer;padding-block:10px}
+.warn p{color:var(--dim);padding-bottom:14px}
+
+.modes{background:var(--deep)}
+.modes .in{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.modes h3{color:var(--fire);margin-top:26px}
+.modes p{color:var(--dim);margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,44px);margin-top:36px}
+.who{display:flex;gap:18px;align-items:end;margin-top:-34px;padding-left:18px;position:relative}
+.who img{width:72px;image-rendering:pixelated}
+.who h3{font-size:38px;padding-top:44px}
+.who p{color:var(--gold)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;margin-top:16px}
+dt{color:var(--dim)}
+#heroes .say{margin-top:10px;color:var(--dim);max-width:52ch}
+.lair{background:#2a1013}
+.lair .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.lair h3{margin-top:14px;color:var(--gold)}
+.lair article p{color:#e0c3b4}
+
+#notes{background:var(--stone)}
+.v{border-top:3px solid var(--line)}
+.v:first-child{margin-top:36px}
+.v:last-child{border-bottom:3px solid var(--line)}
+.v summary{display:flex;flex-wrap:wrap;gap:2px 22px;align-items:baseline;padding-block:18px;cursor:pointer;list-style:none}
+.v summary::-webkit-details-marker{display:none}
+.v summary::after{content:"+";margin-left:auto;font-size:34px;line-height:1;color:var(--fire)}
+.v[open] summary::after{content:"\2013"}
+.v b{font-weight:400;font-size:34px;line-height:1.1;color:var(--gold)}
+.v .name{font-size:26px}
+.v time{color:var(--dim)}
+.v .new{background:var(--fire);color:#1b0d06;padding:0 10px}
+.v .body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(24px,4vw,60px);padding-block:6px 34px}
+.v h4{margin:0 0 6px;font-weight:400;font-size:25px;color:var(--fire)}
+.v ul{padding:0;list-style:none}
+.v li{position:relative;padding-left:24px;margin-bottom:9px}
+.v li::before{content:"";position:absolute;left:0;top:11px;width:9px;height:9px;background:var(--fire)}
+footer{background:var(--deep);padding-block:44px}
+footer .in{display:flex;flex-wrap:wrap;gap:18px 40px;align-items:center;justify-content:space-between}
+footer img{width:150px;image-rendering:pixelated}
+
+@media(max-width:900px){.modes .in{grid-template-columns:minmax(0,1fr)}.lair .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){
+.top{min-height:0;background:url(media/hero-tall.png) 50% 100%/100% auto no-repeat #0b070b;padding-bottom:60vw}
+.top::before{background:linear-gradient(#0b070b 0 calc(100% - 74vw),#0b070b00 calc(100% - 54vw))}
+.pitch{padding-block:10px 20px}
+}
+@media(max-width:700px){
+nav{gap:0 18px}.lang{order:-1;margin-left:0;margin-right:calc(100% - 116px)}
+.grid,.lair .grid,.v .body{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top">
+<nav class="in"><a href="#heroes" data-pt="Heróis">Heroes</a><a href="#bosses" data-pt="Mestres">Bosses</a><a href="#notes" data-pt="Crónicas de versão">Patch notes</a>
+<div class="lang" role="group" aria-label="Language" data-pt-label="Língua"><button id="en" type="button" lang="en" aria-label="English">EN</button><button id="pt" type="button" lang="pt-PT" aria-label="Português">PT</button></div></nav>
+<div class="pitch in"><div>
+<h1><img src="media/logo.png" alt="Cinder Crypt" width="588" height="360"></h1>
+<p class="say" data-pt="Quatro heróis erguem-se contra a horda. Desce à cripta, reúne poderes sem limite e descobre até que fundo ousas ir.">Four heroes stand against the horde. Go down into the crypt, gather powers without limit, and see how deep you can fall.</p>
+<button class="get" id="get" type="button" data-pt="Descarregar para Windows">Download for Windows</button>
+<progress id="bar" max="1" value="0" hidden aria-label="Download progress" data-pt-label="Progresso do download"></progress>
+<p class="meta" id="meta" role="status"></p>
+<details class="warn" id="warn"><summary data-pt="O Windows mostra um aviso?">Does Windows show a warning?</summary><p data-pt="Surge porque o jogo não traz assinatura digital. Escolhe «Mais informações» e depois «Executar mesmo assim».">It appears because the game carries no digital signature. Choose “More info”, then “Run anyway”.</p></details>
+</div></div>
+</header>
+<main>
+<section class="modes"><div class="in"><video src="media/horde.mp4" poster="media/horde.jpg" width="960" height="600" muted loop playsinline preload="none" aria-label="Gameplay: the horde in Last Light" data-pt-label="Jogo: a horda na Última Luz"></video><div>
+<h2 data-pt="Dois caminhos para o teu fim">Two ways to meet your end</h2>
+<h3 data-pt="Descida">Descent</h3><p data-pt="Combate de sala em sala, negoceia com o Barqueiro e enfrenta um mestre da cripta em cada andar. Cada andar tem a sua zona, o seu mapa e a sua lei.">Fight room by room, trade with the Ferryman and face a boss on every floor. Each floor has its own zone, map and rule.</p>
+<h3 data-pt="Última Luz">Last Light</h3><p data-pt="Uma só arena e rondas sem fim, com um mestre da cripta a cada cinco. Resiste enquanto te restar alento.">One arena and rounds without end, with a boss every fifth. Stand for as long as you can.</p>
+<h3 data-pt="Só ou lado a lado">Alone or side by side</h3><p data-pt="Dois jogadores no mesmo ecrã, com teclado e rato ou comando.">Local co-op for two on one screen, with keyboard and mouse or gamepad.</p>
+</div></div></section>
+<section id="heroes"><div class="in"><h2 data-pt="Escolhe quem desce">Choose who goes down</h2><p class="lead" data-pt="Cada herói tem uma arma, uma habilidade e poderes que nenhum outro pode aprender.">Each hero has a weapon, an ability and powers that no other can learn.</p><div class="grid"><article><video src="media/lumen.mp4" poster="media/lumen.jpg" width="960" height="600" muted loop playsinline preload="none" aria-label="Gameplay: Lumen" data-pt-label="Jogo: Lumen"></video><div class="who"><img src="media/hero-lumen.png" alt="" width="64"><div><h3>Lumen</h3><p data-pt="O Portador da Lanterna">The Lanternbearer</p></div></div><dl><dt data-pt="Arma">Weapon</dt><dd data-pt="Arco Longo de Freixo">Ashwood Longbow</dd><dt data-pt="Habilidade">Ability</dt><dd data-pt="Chuva da Lanterna">Lantern Barrage</dd></dl><p class="say" data-pt="Dois arcos de luz juntam-se ao teu durante 5 segundos, e cada flecha trespassa.">Two bows of light join yours for 5 seconds, and every arrow pierces.</p></article><article><video src="media/brakka.mp4" poster="media/brakka.jpg" width="960" height="600" muted loop playsinline preload="none" aria-label="Gameplay: Brakka" data-pt-label="Jogo: Brakka"></video><div class="who"><img src="media/hero-brakka.png" alt="" width="64"><div><h3>Brakka</h3><p data-pt="O Coveiro">The Gravedigger</p></div></div><dl><dt data-pt="Arma">Weapon</dt><dd data-pt="Lança-Virotes">Bolt Thrower</dd><dt data-pt="Habilidade">Ability</dt><dd data-pt="Golpe Sepulcral">Grave Slam</dd></dl><p class="say" data-pt="Um salto, um estrondo, e toda a horda é arremessada para trás.">A leap, a crash, and the whole horde is thrown back.</p></article><article><video src="media/mirela.mp4" poster="media/mirela.jpg" width="960" height="600" muted loop playsinline preload="none" aria-label="Gameplay: Mirela" data-pt-label="Jogo: Mirela"></video><div class="who"><img src="media/hero-mirela.png" alt="" width="64"><div><h3>Mirela</h3><p data-pt="A Bruxa dos Ossos">The Bone Witch</p></div></div><dl><dt data-pt="Arma">Weapon</dt><dd data-pt="Varinha de Osso">Bone Wand</dd><dt data-pt="Habilidade">Ability</dt><dd data-pt="Chamada da Matilha">Pack Call</dd></dl><p class="say" data-pt="Mais três cães espectrais caçam a teu lado durante 8 segundos.">Three more spirit hounds hunt at your side for 8 seconds.</p></article><article><video src="media/aldric.mp4" poster="media/aldric.jpg" width="960" height="600" muted loop playsinline preload="none" aria-label="Gameplay: Aldric" data-pt-label="Jogo: Aldric"></video><div class="who"><img src="media/hero-aldric.png" alt="" width="64"><div><h3>Aldric</h3><p data-pt="O Cavaleiro Ajuramentado">The Oathsworn Knight</p></div></div><dl><dt data-pt="Arma">Weapon</dt><dd data-pt="Espada Longa de Cavaleiro">Knightly Longsword</dd><dt data-pt="Habilidade">Ability</dt><dd data-pt="Remoinho">Whirlwind</dd></dl><p class="say" data-pt="A espada gira durante 2 segundos e ceifa tudo em redor.">The sword spins for 2 seconds and cuts all that stands around.</p></article></div></div></section>
+<section id="bosses" class="lair"><div class="in"><h2 data-pt="Seis aguardam nas profundezas">Six wait below</h2><p class="lead" data-pt="Cada mestre da cripta reina na sua arena. Só eles largam Brasas de Alma, com que se compram melhorias permanentes e trajes.">Every boss rules its own arena. Only they drop Soul Embers, which buy permanent upgrades and skins.</p><div class="grid"><article><video src="media/boss0.mp4" poster="media/boss0.jpg" width="960" height="600" muted loop playsinline preload="none" aria-label="Boss fight: The Bloated Warden" data-pt-label="Combate: O Carcereiro Inchado"></video><h3 data-pt="O Carcereiro Inchado">The Bloated Warden</h3><p data-pt="Guardião do primeiro portão">Keeper of the first gate</p></article><article><video src="media/boss1.mp4" poster="media/boss1.jpg" width="960" height="600" muted loop playsinline preload="none" aria-label="Boss fight: Gloomwing Matriarch" data-pt-label="Combate: Matriarca Asa-Sombria"></video><h3 data-pt="Matriarca Asa-Sombria">Gloomwing Matriarch</h3><p data-pt="Mãe dos morcegos da cripta">Mother of the crypt bats</p></article><article><video src="media/boss2.mp4" poster="media/boss2.jpg" width="960" height="600" muted loop playsinline preload="none" aria-label="Boss fight: The Cinder Idol" data-pt-label="Combate: O Ídolo de Cinzas"></video><h3 data-pt="O Ídolo de Cinzas">The Cinder Idol</h3><p data-pt="Arde, e observa">It burns, and it watches</p></article><article><video src="media/boss3.mp4" poster="media/boss3.jpg" width="960" height="600" muted loop playsinline preload="none" aria-label="Boss fight: The Grave Marshal" data-pt-label="Combate: O Marechal das Campas"></video><h3 data-pt="O Marechal das Campas">The Grave Marshal</h3><p data-pt="Ainda vela pelos mortos">He still guards the dead</p></article><article><video src="media/boss4.mp4" poster="media/boss4.jpg" width="960" height="600" muted loop playsinline preload="none" aria-label="Boss fight: The Ooze Matron" data-pt-label="Combate: A Matrona do Lodo"></video><h3 data-pt="A Matrona do Lodo">The Ooze Matron</h3><p data-pt="Tudo o que toca apodrece">Everything she touches rots</p></article><article><video src="media/boss5.mp4" poster="media/boss5.jpg" width="960" height="600" muted loop playsinline preload="none" aria-label="Boss fight: The Pale Reaper" data-pt-label="Combate: O Ceifeiro Pálido"></video><h3 data-pt="O Ceifeiro Pálido">The Pale Reaper</h3><p data-pt="Não o verás chegar">You will not see it coming</p></article></div></div></section>
+<section id="notes"><div class="in"><h2 data-pt="Crónicas de versão">Patch notes</h2><div id="list"></div><noscript><p class="lead">Patch notes and the download need JavaScript. / As crónicas e o download precisam de JavaScript.</p></noscript></div></section>
+</main>
+<footer><div class="in"><img src="media/logo.png" alt="Cinder Crypt" width="588" height="360"><p id="by" hidden></p><button class="get" id="get2" type="button" data-pt="Descarregar para Windows">Download for Windows</button></div></footer>
+<script>
+{
+const $=id=>document.getElementById(id), TXT={
+ en:{by:n=>`A game by ${n}`,latest:"Latest",meta:(v,d,s)=>`${v}, ${d}. ${s} MB.`,busy:p=>`Downloading: ${p}%`,unpack:"Preparing CinderCrypt.exe…",done:"CinderCrypt.exe is in your downloads folder. Open it to play.",fail:"The download did not finish. Check your connection and try again.",old:"This browser cannot unpack the game. Open the page in a recent Chrome, Edge or Firefox.",notes:"The patch notes did not load. Reload the page to try again."},
+ pt:{by:n=>`Um jogo de ${n}`,latest:"Mais recente",meta:(v,d,s)=>`${v}, ${d}. ${s} MB.`,busy:p=>`A descarregar: ${p}%`,unpack:"A preparar o CinderCrypt.exe…",done:"O CinderCrypt.exe está na tua pasta de transferências. Abre-o e desce à cripta.",fail:"O download não chegou ao fim. Verifica a ligação e tenta de novo.",old:"Este browser não consegue desempacotar o jogo. Abre a página num Chrome, Edge ou Firefox recente.",notes:"As crónicas não carregaram. Recarrega a página para tentar de novo."}};
+let lang="en", latest=null, notes=null, say=null, busy=false;
+const store={get(){try{return localStorage.getItem("cc-lang")}catch{return null}},set(v){try{localStorage.setItem("cc-lang",v)}catch{}}};
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
+const day=iso=>{const [y,m,d]=iso.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString(lang==="pt"?"pt-PT":"en-GB",{day:"numeric",month:"long",year:"numeric"})};
+for(const e of document.querySelectorAll("[data-pt]")) e.dataset.en=e.textContent;
+for(const e of document.querySelectorAll("[data-pt-label]")) e.dataset.enLabel=e.getAttribute("aria-label");
+
+function status(){ $("meta").textContent = say ? say(TXT[lang]) : latest ? TXT[lang].meta(latest.version,day(latest.date),Math.round(latest.download_size/1e6)) : ""; const by=latest&&latest.author; $("by").hidden=!by; if(by) $("by").textContent=TXT[lang].by(by); }
+function drawNotes(){
+  const box=$("list"); 
+  if(notes===false){box.replaceChildren(el("p",TXT[lang].notes,"lead"));return}
+  if(!notes) return;
+  const was=[...box.querySelectorAll("details")].map(d=>d.open);
+  box.replaceChildren(...notes.map((v,i)=>{
+    const d=el("details",null,"v"), s=el("summary"), body=el("div",null,"body"); d.open=was.length?was[i]:i===0;
+    const t=el("time",day(v.date)); t.dateTime=v.date;
+    s.append(el("b",v.version),el("span",v.title[lang],"name"),t); if(i===0) s.append(el("span",TXT[lang].latest,"new"));
+    for(const g of v.groups){const c=el("div"),u=el("ul");u.append(...g[lang].map(x=>el("li",x)));c.append(el("h4",g.h[lang]),u);body.append(c)}
+    d.append(s,body); return d}));
+}
+function setLang(l){
+  lang=l; document.documentElement.lang=l==="pt"?"pt-PT":"en";
+  for(const e of document.querySelectorAll("[data-pt]")) e.textContent=e.dataset[l];
+  for(const e of document.querySelectorAll("[data-pt-label]")) e.setAttribute("aria-label",l==="pt"?e.dataset.ptLabel:e.dataset.enLabel);
+  $("en").setAttribute("aria-pressed",l==="en"); $("pt").setAttribute("aria-pressed",l==="pt");
+  status(); drawNotes();
+}
+for(const l of ["en","pt"]) $(l).onclick=()=>{store.set(l);setLang(l)};
+const saved=store.get(), first=(navigator.languages&&navigator.languages[0]||navigator.language||"en").toLowerCase();
+setLang(saved==="en"||saved==="pt"?saved:first.startsWith("pt")?"pt":"en");
+
+const json=async f=>{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw new Error(f+" "+r.status);return r.json()};
+json("version.json").then(v=>{latest=v;status()}).catch(()=>{});
+json("patch-notes.json").then(n=>{notes=n;drawNotes()}).catch(()=>{notes=false;drawNotes()});
+
+// GitHub keeps no file over 100 MB, so the game is stored compressed and becomes a plain .exe again here.
+async function download(){
+  if(busy) return; busy=true; $("get").disabled=$("get2").disabled=true;
+  scrollTo({top:0});
+  const bar=$("bar"), show=f=>{say=f;status()};
+  try{
+    if(!("DecompressionStream" in window)){show(t=>t.old);return}
+    latest=latest||await json("version.json"); const v=latest;
+    bar.hidden=false; bar.value=0; show(t=>t.busy(0));
+    const r=await fetch(v.file+"?v="+v.build); if(!r.ok) throw new Error("HTTP "+r.status);
+    let got=0,last=0;
+    const count=new TransformStream({transform(c,ctl){got+=c.byteLength;const p=Math.min(100,Math.floor(got/v.download_size*100));if(p!==last){last=p;bar.value=p/100;show(p<100?t=>t.busy(p):t=>t.unpack)}ctl.enqueue(c)}});
+    const data=await new Response(r.body.pipeThrough(count).pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+    const hash=[...new Uint8Array(await crypto.subtle.digest("SHA-256",data))].map(b=>b.toString(16).padStart(2,"0")).join("");
+    if(hash!==v.sha256) throw new Error("The file does not match");
+    const a=el("a"); a.href=URL.createObjectURL(new Blob([data],{type:"application/octet-stream"})); a.download="CinderCrypt.exe"; document.body.append(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href),60000);
+    show(t=>t.done); $("warn").open=true;
+  }catch(e){console.error(e);show(t=>t.fail)}
+  finally{busy=false;bar.hidden=true;$("get").disabled=$("get2").disabled=false}
+}
+$("get").onclick=$("get2").onclick=download;
+
+// Clips play only while on screen; with reduced motion they wait for the visitor to press play.
+const vids=document.querySelectorAll("video");
+if(matchMedia("(prefers-reduced-motion: reduce)").matches) for(const v of vids) v.controls=true;
+else{const see=new IntersectionObserver(es=>{for(const e of es) e.isIntersecting?e.target.play().catch(()=>{}):e.target.pause()},{threshold:.25});for(const v of vids) see.observe(v)}
+}
+</script>
+</body>
+</html>
