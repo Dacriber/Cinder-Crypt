@@ -17,6 +17,17 @@ body:
       description: "What were you doing just before? Name the hero, the mode and the floor or round if you can."
     validations:
       required: false
+  - type: dropdown
+    id: system
+    attributes:
+      label: "System"
+      options:
+        - "Windows"
+        - "Linux"
+        - "Mac"
+        - "Android"
+    validations:
+      required: true
   - type: input
     id: version
     attributes:

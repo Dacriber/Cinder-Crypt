@@ -17,6 +17,17 @@ body:
       description: "O que fazias mesmo antes? Se puderes, diz o herói, o modo e o andar ou a ronda."
     validations:
       required: false
+  - type: dropdown
+    id: system
+    attributes:
+      label: "Sistema"
+      options:
+        - "Windows"
+        - "Linux"
+        - "Mac"
+        - "Android"
+    validations:
+      required: true
   - type: input
     id: version
     attributes:

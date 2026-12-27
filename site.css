@@ -27,7 +27,12 @@ nav a[aria-current]{color:var(--gold);box-shadow:inset 0 -4px var(--fire)}
 .pitch>div{max-width:510px}
 .pitch h1 img{width:min(420px,78vw);image-rendering:pixelated}
 .pitch .say{font-size:27px;line-height:1.25;margin-block:26px 24px}
-.get{display:inline-block;text-decoration:none;font:inherit;font-size:30px;line-height:1.1;color:#1b0d06;background:var(--fire);border:0;padding:16px 28px 18px;cursor:pointer;box-shadow:inset 0 -6px #c2481c,inset 0 6px #ffd45a,0 0 0 4px #1b0d06}
+.hold{display:grid;grid-template-columns:minmax(0,1fr)}
+.hold>*{grid-area:1/1;min-width:0}
+.ghost{visibility:hidden;pointer-events:none}
+.get{display:inline-grid;justify-items:center;align-items:center;text-decoration:none;font:inherit;font-size:30px;line-height:1.1;color:#1b0d06;background:var(--fire);border:0;padding:16px 28px 18px;cursor:pointer;box-shadow:inset 0 -6px #c2481c,inset 0 6px #ffd45a,0 0 0 4px #1b0d06}
+.get>*{grid-area:1/1;font-style:normal}
+.get i::before{content:attr(data-text)}
 .get:hover{background:#ffb04f}
 .get:active{box-shadow:inset 0 6px #c2481c,0 0 0 4px #1b0d06}
 .meta{color:var(--dim);margin-top:16px}

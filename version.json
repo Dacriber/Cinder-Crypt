@@ -55,6 +55,21 @@
         "malwarebytes": false
       },
       "experimental": true
+    },
+    {
+      "id": "android",
+      "name": "CinderCrypt.apk",
+      "file": "download/CinderCrypt.apk",
+      "packed": false,
+      "download_size": 64509563,
+      "size": 64509563,
+      "sha256": "4cf2408495e6b4e28189b19b45148bcf3bb5df9670f9b50f1def3e3238a81e3f",
+      "scan": {
+        "found": 0,
+        "of": 67,
+        "malwarebytes": false
+      },
+      "experimental": true
     }
   ]
 }
