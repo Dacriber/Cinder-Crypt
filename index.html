@@ -132,8 +132,8 @@ nav{gap:0 18px}.lang{order:-1;margin-left:0;margin-right:calc(100% - 116px)}
 <script>
 {
 const $=id=>document.getElementById(id), TXT={
- en:{by:n=>`A game by ${n}`,ver:"Version",latest:"Latest",meta:(v,d,s)=>`Version ${v}, ${d}. ${s} MB.`,busy:p=>`Downloading: ${p}%`,unpack:"Preparing CinderCrypt.exe…",done:"CinderCrypt.exe is in your downloads folder. Open it to play.",fail:"The download did not finish. Check your connection and try again.",old:"This browser cannot unpack the game. Open the page in a recent Chrome, Edge or Firefox.",notes:"The patch notes did not load. Reload the page to try again."},
- pt:{by:n=>`Um jogo de ${n}`,ver:"Versão",latest:"Mais recente",meta:(v,d,s)=>`Versão ${v}, ${d}. ${s} MB.`,busy:p=>`A descarregar: ${p}%`,unpack:"A preparar o CinderCrypt.exe…",done:"O CinderCrypt.exe está na tua pasta de transferências. Abre-o e desce à cripta.",fail:"O download não chegou ao fim. Verifica a ligação e tenta de novo.",old:"Este browser não consegue desempacotar o jogo. Abre a página num Chrome, Edge ou Firefox recente.",notes:"As crónicas não carregaram. Recarrega a página para tentar de novo."}};
+ en:{by:n=>`A game by ${n}`,latest:"Latest",meta:(v,d,s)=>`${v}, ${d}. ${s} MB.`,busy:p=>`Downloading: ${p}%`,unpack:"Preparing CinderCrypt.exe…",done:"CinderCrypt.exe is in your downloads folder. Open it to play.",fail:"The download did not finish. Check your connection and try again.",old:"This browser cannot unpack the game. Open the page in a recent Chrome, Edge or Firefox.",notes:"The patch notes did not load. Reload the page to try again."},
+ pt:{by:n=>`Um jogo de ${n}`,latest:"Mais recente",meta:(v,d,s)=>`${v}, ${d}. ${s} MB.`,busy:p=>`A descarregar: ${p}%`,unpack:"A preparar o CinderCrypt.exe…",done:"O CinderCrypt.exe está na tua pasta de transferências. Abre-o e desce à cripta.",fail:"O download não chegou ao fim. Verifica a ligação e tenta de novo.",old:"Este browser não consegue desempacotar o jogo. Abre a página num Chrome, Edge ou Firefox recente.",notes:"As crónicas não carregaram. Recarrega a página para tentar de novo."}};
 let lang="en", latest=null, notes=null, say=null, busy=false;
 const store={get(){try{return localStorage.getItem("cc-lang")}catch{return null}},set(v){try{localStorage.setItem("cc-lang",v)}catch{}}};
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
@@ -141,7 +141,7 @@ const day=iso=>{const [y,m,d]=iso.split("-").map(Number);return new Date(y,m-1,d
 for(const e of document.querySelectorAll("[data-pt]")) e.dataset.en=e.textContent;
 for(const e of document.querySelectorAll("[data-pt-label]")) e.dataset.enLabel=e.getAttribute("aria-label");
 
-function status(){ $("meta").textContent = say ? say(TXT[lang]) : latest ? TXT[lang].meta([latest.version,latest.stage].filter(Boolean).join(" "),day(latest.date),Math.round(latest.download_size/1e6)) : ""; const by=latest&&latest.author; $("by").hidden=!by; if(by) $("by").textContent=TXT[lang].by(by); }
+function status(){ $("meta").textContent = say ? say(TXT[lang]) : latest ? TXT[lang].meta(latest.version,day(latest.date),Math.round(latest.download_size/1e6)) : ""; const by=latest&&latest.author; $("by").hidden=!by; if(by) $("by").textContent=TXT[lang].by(by); }
 function drawNotes(){
   const box=$("list"); 
   if(notes===false){box.replaceChildren(el("p",TXT[lang].notes,"lead"));return}
@@ -150,7 +150,7 @@ function drawNotes(){
   box.replaceChildren(...notes.map((v,i)=>{
     const d=el("details",null,"v"), s=el("summary"), body=el("div",null,"body"); d.open=was.length?was[i]:i===0;
     const t=el("time",day(v.date)); t.dateTime=v.date;
-    s.append(el("b",[TXT[lang].ver,v.version,v.stage].filter(Boolean).join(" ")),el("span",v.title[lang],"name"),t); if(i===0) s.append(el("span",TXT[lang].latest,"new"));
+    s.append(el("b",v.version),el("span",v.title[lang],"name"),t); if(i===0) s.append(el("span",TXT[lang].latest,"new"));
     for(const g of v.groups){const c=el("div"),u=el("ul");u.append(...g[lang].map(x=>el("li",x)));c.append(el("h4",g.h[lang]),u);body.append(c)}
     d.append(s,body); return d}));
 }
@@ -178,7 +178,7 @@ async function download(){
     if(!("DecompressionStream" in window)){show(t=>t.old);return}
     latest=latest||await json("version.json"); const v=latest;
     bar.hidden=false; bar.value=0; show(t=>t.busy(0));
-    const r=await fetch(v.file+"?v="+v.version); if(!r.ok) throw new Error("HTTP "+r.status);
+    const r=await fetch(v.file+"?v="+v.build); if(!r.ok) throw new Error("HTTP "+r.status);
     let got=0,last=0;
     const count=new TransformStream({transform(c,ctl){got+=c.byteLength;const p=Math.min(100,Math.floor(got/v.download_size*100));if(p!==last){last=p;bar.value=p/100;show(p<100?t=>t.busy(p):t=>t.unpack)}ctl.enqueue(c)}});
     const data=await new Response(r.body.pipeThrough(count).pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();

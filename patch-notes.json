@@ -1,6 +1,7 @@
 [
   {
-    "version": "0.4",
+    "build": 4,
+    "version": "Alpha 0.4",
     "date": "2026-12-27",
     "title": {
       "en": "No two floors alike",
@@ -76,7 +77,8 @@
     ]
   },
   {
-    "version": "0.3",
+    "build": 3,
+    "version": "Alpha 0.3",
     "date": "2026-12-27",
     "title": {
       "en": "The crypt comes alive",
@@ -124,7 +126,8 @@
     ]
   },
   {
-    "version": "0.2",
+    "build": 2,
+    "version": "Alpha 0.2",
     "date": "2026-12-26",
     "title": {
       "en": "Evolutions, relics and a second hero",
@@ -220,7 +223,8 @@
     ]
   },
   {
-    "version": "0.1",
+    "build": 1,
+    "version": "Alpha 0.1",
     "date": "2026-12-15",
     "title": {
       "en": "The gate opens",

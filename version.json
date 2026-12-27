@@ -1,7 +1,7 @@
 {
-  "version": "0.4",
-  "stage": "",
-  "author": "",
+  "build": 4,
+  "version": "Alpha 0.4",
+  "author": "Dacriber",
   "date": "2026-12-27",
   "file": "download/CinderCrypt.exe.gz",
   "download_size": 44588600,
