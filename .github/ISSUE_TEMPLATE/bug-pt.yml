@@ -1,0 +1,33 @@
+name: "Relatar um erro (Português)"
+description: "Algo no jogo não funciona."
+title: "Erro: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "O que aconteceu?"
+      description: "Conta o que viste e o que esperavas."
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: "Como se repete?"
+      description: "O que fazias mesmo antes? Se puderes, diz o herói, o modo e o andar ou a ronda."
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: "Versão do jogo"
+      description: "Por exemplo: Beta 0.1"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Imagens ou outros pormenores"
+      description: "Arrasta as imagens para aqui."
+    validations:
+      required: false

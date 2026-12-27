@@ -1,0 +1,33 @@
+name: "Report a bug (English)"
+description: "Something in the game is broken."
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened?"
+      description: "Say what you saw and what you expected."
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: "How can it be repeated?"
+      description: "What were you doing just before? Name the hero, the mode and the floor or round if you can."
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: "Game version"
+      description: "For example: Beta 0.1"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Screenshots or anything else"
+      description: "Drag images here."
+    validations:
+      required: false
