@@ -1,13 +1,30 @@
 {
-  "build": 4,
-  "version": "Alpha 0.4",
+  "build": 5,
+  "version": "Beta 0.1",
   "author": "Dacriber",
   "date": "2026-12-27",
   "file": "download/CinderCrypt.exe.gz",
-  "download_size": 44588600,
-  "size": 113915400,
-  "sha256": "700d20e3ab727233ff7872d33ba90f639fccbc8c2ed6c7a3674a9a4d3f36b8ca",
+  "download_size": 48680282,
+  "size": 118416344,
+  "sha256": "b936b0eeaccc63d171d5955ff7a5ccce53523ed36065a876dc9c3c48a77a5dd0",
   "languages": [
-    "en"
+    "en",
+    "pt"
+  ],
+  "systems": [
+    {
+      "id": "windows",
+      "name": "CinderCrypt.exe",
+      "file": "download/CinderCrypt.exe.gz",
+      "packed": true,
+      "download_size": 48680282,
+      "size": 118416344,
+      "sha256": "b936b0eeaccc63d171d5955ff7a5ccce53523ed36065a876dc9c3c48a77a5dd0",
+      "scan": {
+        "found": 0,
+        "of": 68,
+        "malwarebytes": false
+      }
+    }
   ]
 }
