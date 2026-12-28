@@ -1,12 +1,12 @@
 {
-  "build": 7,
-  "version": "Beta 0.2.1",
+  "build": 8,
+  "version": "Beta 0.2.2",
   "author": "Dacriber",
   "date": "2026-12-28",
   "file": "download/CinderCrypt.exe.gz",
-  "download_size": 53264773,
-  "size": 121588512,
-  "sha256": "1afea95c4a265cfe97ac45eb803f9836e448c8ac4ac5d118d4443f3b860acf76",
+  "download_size": 54567265,
+  "size": 122977888,
+  "sha256": "bd89b154f9152d100524c2fe129154cfe7f168e9bf4db1c77133e0d10bfce4fa",
   "languages": [
     "en",
     "pt"
@@ -17,9 +17,9 @@
       "name": "CinderCrypt.exe",
       "file": "download/CinderCrypt.exe.gz",
       "packed": true,
-      "download_size": 53264773,
-      "size": 121588512,
-      "sha256": "1afea95c4a265cfe97ac45eb803f9836e448c8ac4ac5d118d4443f3b860acf76",
+      "download_size": 54567265,
+      "size": 122977888,
+      "sha256": "bd89b154f9152d100524c2fe129154cfe7f168e9bf4db1c77133e0d10bfce4fa",
       "scan": {
         "found": 2,
         "of": 68,
@@ -31,9 +31,9 @@
       "name": "CinderCrypt-Linux.tar.gz",
       "file": "download/CinderCrypt-Linux.tar.gz",
       "packed": false,
-      "download_size": 46342181,
-      "size": 92920361,
-      "sha256": "6f1f4376f81c25daa1691fca0086961cdffe3c9759648ff24d44cad429cc90a5",
+      "download_size": 47643461,
+      "size": 94309737,
+      "sha256": "949ea68e68d686280c04efa823a823cffa36395b0a8b109cc3f914a01b5e8393",
       "scan": {
         "found": 0,
         "of": 63,
@@ -46,9 +46,9 @@
       "name": "CinderCrypt-Mac.zip",
       "file": "download/CinderCrypt-Mac.zip",
       "packed": false,
-      "download_size": 74554747,
-      "size": 166387515,
-      "sha256": "24c93b667391b2683106823b9ce9c0e9d3d5c1ce2e5fbf80fbb44af3842a3d0a",
+      "download_size": 75856860,
+      "size": 167776891,
+      "sha256": "fb1a18766a76eacfd7bbbc132584f4bc30b5ab455f721810047b9d3936ae5944",
       "scan": {
         "found": 0,
         "of": 64,
@@ -61,12 +61,12 @@
       "name": "CinderCrypt.apk",
       "file": "download/CinderCrypt.apk",
       "packed": false,
-      "download_size": 68012753,
-      "size": 68012753,
-      "sha256": "12d9629b7f3e2eeb2d6f04e38229790b1def898400a1c1eb4e6d7d8c40d8786a",
+      "download_size": 69367965,
+      "size": 69367965,
+      "sha256": "2c8e73d16666477bf4fda02a6591f601b4984529cf563a411ee92b68f1ad0910",
       "scan": {
         "found": 0,
-        "of": 65,
+        "of": 67,
         "malwarebytes": true
       },
       "experimental": true
