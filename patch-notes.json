@@ -1,5 +1,109 @@
 [
   {
+    "build": 8,
+    "version": "Beta 0.2.2",
+    "date": "2026-12-28",
+    "title": {
+      "en": "What burns in the dark",
+      "pt": "O que arde nas trevas"
+    },
+    "groups": [
+      {
+        "h": {
+          "en": "Powers",
+          "pt": "Poderes"
+        },
+        "en": [
+          "The 23 strongest powers now come only on epic cards or better.",
+          "Whetstone, Swift Hands and Yew Limbs give half as much per stack, up to 40 stacks.",
+          "Bone Hound adds a hound every 3 stacks instead of 4, up to 10 hounds.",
+          "Wisp Familiar and Orbiting Shards work from the first card.",
+          "Fixed: wisps circled around close enemies without hitting them."
+        ],
+        "pt": [
+          "Os 23 poderes mais fortes surgem agora só em cartas épicas ou melhores.",
+          "Pedra de Amolar, Mãos Ligeiras e Braços de Teixo dão metade por carga, até 40 cargas.",
+          "Cão de Ossos traz mais um cão a cada 3 cargas em vez de 4, até 10 cães.",
+          "Fogo-Fátuo Fiel e Lâminas Orbitais funcionam desde a primeira carta.",
+          "Corrigido: os fogos-fátuos giravam em volta dos inimigos próximos sem os atingir."
+        ]
+      },
+      {
+        "h": {
+          "en": "Two players",
+          "pt": "Dois jogadores"
+        },
+        "en": [
+          "Online, cards, chests and relics open for both at once. Whoever finishes first sees both heroes and their powers while waiting.",
+          "You can walk while your map is open, and your friend sees a sign over your hero.",
+          "On a shared screen, too, the map no longer stops the game, and you can see through it.",
+          "Altars and trapped chests only affect whoever opened them, and each player may use the altar once.",
+          "A freed prisoner heals both heroes."
+        ],
+        "pt": [
+          "Pela internet, cartas, baús e relíquias abrem-se para ambos ao mesmo tempo. Quem acaba primeiro vê os dois heróis e os seus poderes enquanto espera.",
+          "Podes andar com o teu mapa aberto, e o teu amigo vê um sinal sobre o teu herói.",
+          "Também no mesmo ecrã o mapa já não pára o jogo, e vê-se através dele.",
+          "Os altares e os baús armadilhados só afetam quem os abriu, e cada jogador pode usar o altar uma vez.",
+          "Um prisioneiro libertado cura ambos os heróis."
+        ]
+      },
+      {
+        "h": {
+          "en": "In the crypt",
+          "pt": "Na cripta"
+        },
+        "en": [
+          "Travelling on the map takes you to the middle of the room.",
+          "Prices in the shop and at the Ferryman rise more on every floor.",
+          "Fixed: in Last Light a boss far out of sight could be held behind pillars for good.",
+          "Swollen mushrooms settle when the fight is over."
+        ],
+        "pt": [
+          "Viajar pelo mapa leva-te ao meio da sala.",
+          "Os preços da loja e do Barqueiro sobem mais a cada andar.",
+          "Corrigido: na Última Luz, um mestre da cripta longe da vista podia ficar preso atrás de pilares para sempre.",
+          "Os cogumelos inchados acalmam quando o combate termina."
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "clip": "fire",
+        "title": {
+          "en": "Fire that transforms",
+          "pt": "Fogo que transforma"
+        },
+        "text": {
+          "en": "Burning enemies turn to glowing charcoal, in the colour of the hero who lit them. Bosses burn in a pyre of their own.",
+          "pt": "Quem arde torna-se carvão em brasa, na cor do herói que ateou o fogo. Os mestres da cripta ardem numa pira só sua."
+        }
+      },
+      {
+        "clip": "choose",
+        "title": {
+          "en": "Choose together, walk on",
+          "pt": "Escolham juntos, sigam caminho"
+        },
+        "text": {
+          "en": "Online, both of you pick your cards at the same time. Each has their own map, and the game goes on behind it.",
+          "pt": "Pela internet, ambos escolhem as cartas ao mesmo tempo. Cada um tem o seu mapa, e o jogo prossegue por trás dele."
+        }
+      },
+      {
+        "clip": "perks",
+        "title": {
+          "en": "Powers rebalanced",
+          "pt": "Poderes reequilibrados"
+        },
+        "text": {
+          "en": "The strongest powers are now epic. Mirela leads up to 10 hounds, and wisps and blades join you from the first card.",
+          "pt": "Os poderes mais fortes são agora épicos. A Mirela guia até 10 cães, e fogos-fátuos e lâminas juntam-se a ti desde a primeira carta."
+        }
+      }
+    ]
+  },
+  {
     "build": 7,
     "version": "Beta 0.2.1",
     "date": "2026-12-28",
@@ -77,41 +181,6 @@
           "Heróis, inimigos e despojos atrás de coisas altas ficam tapados e mostram um contorno, para que nunca os percas de vista.",
           "No ecrã dos heróis, cada herói e cada pose têm o mesmo tamanho e o mesmo lugar, e a imagem mexe-se."
         ]
-      }
-    ],
-    "highlights": [
-      {
-        "clip": "duo",
-        "title": {
-          "en": "Last Light for two",
-          "pt": "Última Luz a dois"
-        },
-        "text": {
-          "en": "Hold the arena online with a friend. Each hero has their own view, and the horde rises around both.",
-          "pt": "Resiste na arena com um amigo, pela internet. Cada herói tem a sua própria vista, e a horda ergue-se em volta de ambos."
-        }
-      },
-      {
-        "clip": "room",
-        "title": {
-          "en": "A new online room",
-          "pt": "Uma nova sala"
-        },
-        "text": {
-          "en": "Choose the mode, mark yourselves ready and let the countdown begin the run. Afterwards you return to the room together.",
-          "pt": "Escolham o modo, deem-se por prontos e deixem a contagem começar a jornada. No fim regressam à sala juntos."
-        }
-      },
-      {
-        "clip": "pad",
-        "title": {
-          "en": "Controllers obey again",
-          "pt": "Os comandos voltam a obedecer"
-        },
-        "text": {
-          "en": "Walk and aim with the sticks, even with other devices connected. The new Steam Controller works too.",
-          "pt": "Anda e aponta com os manípulos, mesmo com outros aparelhos ligados. O novo Steam Controller também funciona."
-        }
       }
     ]
   },
