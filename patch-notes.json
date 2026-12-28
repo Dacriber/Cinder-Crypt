@@ -1,5 +1,121 @@
 [
   {
+    "build": 7,
+    "version": "Beta 0.2.1",
+    "date": "2026-12-28",
+    "title": {
+      "en": "The last watch for two",
+      "pt": "A última vigília a dois"
+    },
+    "groups": [
+      {
+        "h": {
+          "en": "Online",
+          "pt": "Pela internet"
+        },
+        "en": [
+          "Both players need Beta 0.2.1. Different versions warn both players and cannot start a run.",
+          "The host of the room chooses Descent or Last Light. When both are ready the run begins in 15 seconds, or at once with a button.",
+          "After a run the room shows what each of you did: foes slain, damage, friends raised and time.",
+          "If one player leaves the room, their place is kept and the same code lets them back in.",
+          "An arrow at the edge of the screen points to your friend when they are out of view.",
+          "When one player pauses, the other sees who paused.",
+          "Fixed: the room dropped while you waited, and heroes turned invisible after travelling on the map."
+        ],
+        "pt": [
+          "Ambos os jogadores precisam da Beta 0.2.1. Versões diferentes avisam os dois e não podem começar uma jornada.",
+          "O anfitrião da sala escolhe a Descida ou a Última Luz. Com ambos prontos, a jornada começa em 15 segundos, ou logo com um botão.",
+          "Depois da jornada, a sala mostra o que cada um fez: inimigos abatidos, dano, amigos erguidos e tempo.",
+          "Se um jogador sair da sala, o lugar dele fica guardado e o mesmo código deixa-o voltar.",
+          "Uma seta na margem do ecrã aponta para o teu amigo quando ele está fora de vista.",
+          "Quando um jogador faz uma pausa, o outro vê quem a fez.",
+          "Corrigido: a sala caía enquanto esperavas, e os heróis ficavam invisíveis depois de viajar no mapa."
+        ]
+      },
+      {
+        "h": {
+          "en": "Two players",
+          "pt": "Dois jogadores"
+        },
+        "en": [
+          "When Mirela falls, her hounds run to her, lie down with their heads on their paws and wait in silence until she is raised.",
+          "Each player picks their own prize from a chest and can buy their own copy of each item in the shop, with the shared gold.",
+          "A fallen player picks their prize after being raised.",
+          "Fixed: arrows and abilities of a fallen hero hung in the room."
+        ],
+        "pt": [
+          "Quando a Mirela cai, os seus cães correm para ela, deitam-se com a cabeça sobre as patas e esperam em silêncio até ela ser erguida.",
+          "Cada jogador escolhe o seu próprio prémio de um baú e pode comprar a sua cópia de cada artigo na loja, com o ouro comum.",
+          "Quem está caído escolhe o seu prémio depois de ser erguido.",
+          "Corrigido: as flechas e as habilidades de um herói caído ficavam presas na sala."
+        ]
+      },
+      {
+        "h": {
+          "en": "Controls",
+          "pt": "Controlos"
+        },
+        "en": [
+          "The new Steam Controller works without going through Steam.",
+          "With auto-aim on, the mouse pointer is hidden while you fight. It still shows in menus and in the shop."
+        ],
+        "pt": [
+          "O novo Steam Controller funciona sem passar pelo Steam.",
+          "Com a mira automática, o ponteiro do rato esconde-se enquanto combates. Continua a ver-se nos menus e na loja."
+        ]
+      },
+      {
+        "h": {
+          "en": "In the crypt",
+          "pt": "Na cripta"
+        },
+        "en": [
+          "Heroes, enemies and loot behind tall things are covered by them and show an outline, so you never lose sight of them.",
+          "On the hero screen, every hero and pose has the same size and stands in the same place, and the picture moves."
+        ],
+        "pt": [
+          "Heróis, inimigos e despojos atrás de coisas altas ficam tapados e mostram um contorno, para que nunca os percas de vista.",
+          "No ecrã dos heróis, cada herói e cada pose têm o mesmo tamanho e o mesmo lugar, e a imagem mexe-se."
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "clip": "duo",
+        "title": {
+          "en": "Last Light for two",
+          "pt": "Última Luz a dois"
+        },
+        "text": {
+          "en": "Hold the arena online with a friend. Each hero has their own view, and the horde rises around both.",
+          "pt": "Resiste na arena com um amigo, pela internet. Cada herói tem a sua própria vista, e a horda ergue-se em volta de ambos."
+        }
+      },
+      {
+        "clip": "room",
+        "title": {
+          "en": "A new online room",
+          "pt": "Uma nova sala"
+        },
+        "text": {
+          "en": "Choose the mode, mark yourselves ready and let the countdown begin the run. Afterwards you return to the room together.",
+          "pt": "Escolham o modo, deem-se por prontos e deixem a contagem começar a jornada. No fim regressam à sala juntos."
+        }
+      },
+      {
+        "clip": "pad",
+        "title": {
+          "en": "Controllers obey again",
+          "pt": "Os comandos voltam a obedecer"
+        },
+        "text": {
+          "en": "Walk and aim with the sticks, even with other devices connected. The new Steam Controller works too.",
+          "pt": "Anda e aponta com os manípulos, mesmo com outros aparelhos ligados. O novo Steam Controller também funciona."
+        }
+      }
+    ]
+  },
+  {
     "build": 6,
     "version": "Beta 0.2",
     "date": "2026-12-28",
@@ -145,41 +261,6 @@
           "O progresso fica agora guardado num ficheiro cifrado. O da Beta 0.1 passa para esta versão.",
           "Leva o teu progresso para outro aparelho com um código, nos Registos."
         ]
-      }
-    ],
-    "highlights": [
-      {
-        "clip": "online",
-        "title": {
-          "en": "Two against the dark",
-          "pt": "Dois contra as trevas"
-        },
-        "text": {
-          "en": "Play the Descent online with a friend: one creates a room, the other types its code.",
-          "pt": "Joga a Descida pela internet com um amigo: um cria a sala, o outro escreve o código."
-        }
-      },
-      {
-        "clip": "arena",
-        "title": {
-          "en": "A giant Last Light",
-          "pt": "Uma Última Luz gigante"
-        },
-        "text": {
-          "en": "The arena is nine times larger, and the minimap shows the loot you left behind.",
-          "pt": "A arena é nove vezes maior, e o minimapa mostra o que deixaste para trás."
-        }
-      },
-      {
-        "clip": "services",
-        "title": {
-          "en": "Gold has new uses",
-          "pt": "O ouro tem novos usos"
-        },
-        "text": {
-          "en": "The Ferryman heals, trades powers, throws the bones and raises your ability.",
-          "pt": "O Barqueiro cura, troca poderes, lança os ossos e eleva a tua habilidade."
-        }
       }
     ]
   },
