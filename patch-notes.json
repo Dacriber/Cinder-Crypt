@@ -1,5 +1,189 @@
 [
   {
+    "build": 6,
+    "version": "Beta 0.2",
+    "date": "2026-12-28",
+    "title": {
+      "en": "Two against the dark",
+      "pt": "Dois contra as trevas"
+    },
+    "groups": [
+      {
+        "h": {
+          "en": "Online",
+          "pt": "Pela internet"
+        },
+        "en": [
+          "Two players, each on their own device. Windows, Linux, Mac and Android can play together, and both may pick the same hero.",
+          "Coins and hearts are shared and drops are doubled, but every enemy has twice the health.",
+          "Raise a fallen friend, and send quick signals: Help, Let's go, Wait, Shop, Thanks.",
+          "If the connection drops, the game waits 10 seconds. The run is saved for the same two players.",
+          "Online play is new. If something fails, tell us on the web page."
+        ],
+        "pt": [
+          "Dois jogadores, cada um no seu aparelho. Windows, Linux, Mac e Android jogam juntos, e ambos podem escolher o mesmo herói.",
+          "As moedas e os corações são de ambos e os despojos são a dobrar, mas cada inimigo tem o dobro da vida.",
+          "Ergue um amigo caído, e envia sinais rápidos: Ajuda, Vamos, Espera, Loja, Obrigado.",
+          "Se a ligação se perder, o jogo espera 10 segundos. A jornada fica guardada para os mesmos dois jogadores.",
+          "O jogo pela internet é novo. Se algo falhar, conta-nos na página do jogo."
+        ]
+      },
+      {
+        "h": {
+          "en": "Last Light",
+          "pt": "Última Luz"
+        },
+        "en": [
+          "The minimap shows experience, hearts, chests and where you are.",
+          "The break between rounds now lasts 10 seconds, so there is time to fetch what you left behind."
+        ],
+        "pt": [
+          "O minimapa mostra experiência, corações, baús e o lugar onde estás.",
+          "A pausa entre rondas dura agora 10 segundos, para que possas ir buscar o que ficou para trás."
+        ]
+      },
+      {
+        "h": {
+          "en": "The Ferryman",
+          "pt": "O Barqueiro"
+        },
+        "en": [
+          "Talk to him to see what he does for gold. Prices rise on every floor.",
+          "Bind wounds: heal a quarter of your HP.",
+          "Trade a power: give up to 3 stacks of one power for as many of another. You see both before you pay.",
+          "Throw the bones, up to 3 times per stall: double your coins, a power-up, a Sealed Relic, or nothing.",
+          "Fresh goods: new goods on the whole stall. A reserved item stays.",
+          "Raise your ability by one level, for a very high price.",
+          "Each of his three looks now has its own way of speaking."
+        ],
+        "pt": [
+          "Fala com ele para saberes o que faz por ouro. Os preços sobem a cada andar.",
+          "Tratar feridas: cura um quarto da tua vida.",
+          "Trocar um poder: dá até 3 cargas de um poder e recebe outras tantas de outro. Vês ambos antes de pagares.",
+          "Lançar os ossos, até 3 vezes por banca: o dobro das moedas, um poder, uma Relíquia Selada, ou nada.",
+          "Nova mercadoria: toda a banca se renova. O artigo reservado fica.",
+          "Eleva a tua habilidade um nível, por um preço muito alto.",
+          "Cada um dos seus três rostos tem agora a sua maneira de falar."
+        ]
+      },
+      {
+        "h": {
+          "en": "Heroes",
+          "pt": "Heróis"
+        },
+        "en": [
+          "Abilities have five levels. Level-up cards can raise them, and each level changes how the ability works.",
+          "The hero screen shows each hero in four poses, always whole inside the frame."
+        ],
+        "pt": [
+          "As habilidades têm cinco níveis. As cartas de subida de nível podem elevá-las, e cada nível muda o modo como a habilidade atua.",
+          "O ecrã dos heróis mostra cada um em quatro poses, sempre inteiro dentro da moldura."
+        ]
+      },
+      {
+        "h": {
+          "en": "Descent",
+          "pt": "Descida"
+        },
+        "en": [
+          "New walls and doors, and new bone spikes and mushrooms.",
+          "One look of the first boss, the living gate, has six new attacks.",
+          "After floor 6, mini-bosses come back stronger. At half health they turn furious, with a spectre behind them.",
+          "The first boss has more health, so the fight lasts longer."
+        ],
+        "pt": [
+          "Novos muros e portas, e novos espinhos de osso e cogumelos.",
+          "Um dos rostos do primeiro mestre da cripta, o portão vivo, tem seis novos ataques.",
+          "Passado o sexto andar, os guardiões regressam mais fortes. A meio da vida enfurecem-se, com um espectro atrás de si.",
+          "O primeiro mestre da cripta tem mais vida, e o combate dura mais."
+        ]
+      },
+      {
+        "h": {
+          "en": "Balance",
+          "pt": "Equilíbrio"
+        },
+        "en": [
+          "Hearts and epic cards are ten times rarer in the Descent.",
+          "The trapped chest takes a fifth of your HP on floor 1, and more on each floor below.",
+          "Leaving in the middle of a fight returns everything to how it was before the fight began."
+        ],
+        "pt": [
+          "Os corações e as cartas épicas são dez vezes mais raros na Descida.",
+          "O baú armadilhado tira um quinto da tua vida no primeiro andar, e mais em cada andar abaixo.",
+          "Quem sai a meio de um combate encontra tudo como estava antes de ele começar."
+        ]
+      },
+      {
+        "h": {
+          "en": "Controls and settings",
+          "pt": "Controlos e definições"
+        },
+        "en": [
+          "The gamepad works in every menu, and PlayStation controllers show their own buttons.",
+          "A new crosshair marks where you aim. With auto-aim it marks the enemy.",
+          "Choose the size of the minimap in Settings.",
+          "Reset your progress in Settings, with a way back."
+        ],
+        "pt": [
+          "O comando funciona em todos os menus, e os comandos PlayStation mostram os seus próprios botões.",
+          "Uma nova mira marca para onde apontas. Com a mira automática, marca o inimigo.",
+          "Escolhe o tamanho do minimapa nas Definições.",
+          "Apaga o teu progresso nas Definições, com maneira de voltar atrás."
+        ]
+      },
+      {
+        "h": {
+          "en": "Saves",
+          "pt": "Progresso guardado"
+        },
+        "en": [
+          "Progress is now saved in an encrypted file. Your Beta 0.1 progress is carried over.",
+          "Move your progress to another device with a code, in Records."
+        ],
+        "pt": [
+          "O progresso fica agora guardado num ficheiro cifrado. O da Beta 0.1 passa para esta versão.",
+          "Leva o teu progresso para outro aparelho com um código, nos Registos."
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "clip": "online",
+        "title": {
+          "en": "Two against the dark",
+          "pt": "Dois contra as trevas"
+        },
+        "text": {
+          "en": "Play the Descent online with a friend: one creates a room, the other types its code.",
+          "pt": "Joga a Descida pela internet com um amigo: um cria a sala, o outro escreve o código."
+        }
+      },
+      {
+        "clip": "arena",
+        "title": {
+          "en": "A giant Last Light",
+          "pt": "Uma Última Luz gigante"
+        },
+        "text": {
+          "en": "The arena is nine times larger, and the minimap shows the loot you left behind.",
+          "pt": "A arena é nove vezes maior, e o minimapa mostra o que deixaste para trás."
+        }
+      },
+      {
+        "clip": "services",
+        "title": {
+          "en": "Gold has new uses",
+          "pt": "O ouro tem novos usos"
+        },
+        "text": {
+          "en": "The Ferryman heals, trades powers, throws the bones and raises your ability.",
+          "pt": "O Barqueiro cura, troca poderes, lança os ossos e eleva a tua habilidade."
+        }
+      }
+    ]
+  },
+  {
     "build": 5,
     "version": "Beta 0.1",
     "date": "2026-12-27",
@@ -137,41 +321,6 @@
           "O menu principal avisa-te quando há uma nova versão.",
           "Nova página de Créditos."
         ]
-      }
-    ],
-    "highlights": [
-      {
-        "clip": "ferry",
-        "title": {
-          "en": "Fight the Ferryman",
-          "pt": "Desafia o Barqueiro"
-        },
-        "text": {
-          "en": "Win and his whole stall is free, but his ghost may come looking for you.",
-          "pt": "Vence, e toda a banca é tua; mas o seu fantasma pode vir à tua procura."
-        }
-      },
-      {
-        "clip": "guardian",
-        "title": {
-          "en": "Eight new mini-bosses",
-          "pt": "Oito novos guardiões da cripta"
-        },
-        "text": {
-          "en": "Four in The Rotgarden and four in The Frozen Vault, each with its own entrance and relic.",
-          "pt": "Quatro no Jardim Pútrido e quatro na Câmara Gelada, cada um com a sua entrada e a sua relíquia."
-        }
-      },
-      {
-        "clip": "lava",
-        "title": {
-          "en": "Push foes into the lava",
-          "pt": "Empurra os inimigos para a lava"
-        },
-        "text": {
-          "en": "It bubbles, erupts and burns them, mini-bosses too, unless they fly.",
-          "pt": "Ela borbulha, irrompe e queima-os, e também aos guardiões, salvo os que voam."
-        }
       }
     ]
   },
