@@ -1,12 +1,12 @@
 {
-  "build": 5,
-  "version": "Beta 0.1",
+  "build": 6,
+  "version": "Beta 0.2",
   "author": "Dacriber",
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "file": "download/CinderCrypt.exe.gz",
-  "download_size": 48680282,
-  "size": 118416344,
-  "sha256": "b936b0eeaccc63d171d5955ff7a5ccce53523ed36065a876dc9c3c48a77a5dd0",
+  "download_size": 51773127,
+  "size": 121584296,
+  "sha256": "d209110d1e2a940f3c1f95bf08357a4365b4ab6f723d8fb8b0d93d425231537b",
   "languages": [
     "en",
     "pt"
@@ -17,13 +17,13 @@
       "name": "CinderCrypt.exe",
       "file": "download/CinderCrypt.exe.gz",
       "packed": true,
-      "download_size": 48680282,
-      "size": 118416344,
-      "sha256": "b936b0eeaccc63d171d5955ff7a5ccce53523ed36065a876dc9c3c48a77a5dd0",
+      "download_size": 51773127,
+      "size": 121584296,
+      "sha256": "d209110d1e2a940f3c1f95bf08357a4365b4ab6f723d8fb8b0d93d425231537b",
       "scan": {
         "found": 0,
-        "of": 68,
-        "malwarebytes": false
+        "of": 67,
+        "malwarebytes": true
       }
     },
     {
@@ -31,13 +31,13 @@
       "name": "CinderCrypt-Linux.tar.gz",
       "file": "download/CinderCrypt-Linux.tar.gz",
       "packed": false,
-      "download_size": 39980319,
-      "size": 84934223,
-      "sha256": "071e9044f9b0800ed98c92b7599bc94d03f06773d6c589da28d61cd943977dec",
+      "download_size": 43185933,
+      "size": 88102111,
+      "sha256": "0fe013063f52272a186cf8c4ad36d76d01ea872f8ad35548ffe1a6a49d2d6158",
       "scan": {
         "found": 0,
-        "of": 60,
-        "malwarebytes": false
+        "of": 63,
+        "malwarebytes": true
       },
       "experimental": true
     },
@@ -46,13 +46,13 @@
       "name": "CinderCrypt-Mac.zip",
       "file": "download/CinderCrypt-Mac.zip",
       "packed": false,
-      "download_size": 75250908,
-      "size": 199455110,
-      "sha256": "cd59709d337ba2fba4719f8e7c95ce3c1e7cd752692678a5ccc997b2d853d083",
+      "download_size": 78343755,
+      "size": 202622998,
+      "sha256": "c5040c4e8b1962560780c996b4d0ef84b9519b3a60640104eff3874e5bcb5004",
       "scan": {
         "found": 0,
-        "of": 65,
-        "malwarebytes": false
+        "of": 64,
+        "malwarebytes": true
       },
       "experimental": true
     },
@@ -61,13 +61,13 @@
       "name": "CinderCrypt.apk",
       "file": "download/CinderCrypt.apk",
       "packed": false,
-      "download_size": 64509563,
-      "size": 64509563,
-      "sha256": "4cf2408495e6b4e28189b19b45148bcf3bb5df9670f9b50f1def3e3238a81e3f",
+      "download_size": 67626348,
+      "size": 67626348,
+      "sha256": "7d6ba5a52384ba0cb5ddf034ee059a4c25e5393c3e291eb02a6bdee6b941d7d0",
       "scan": {
         "found": 0,
         "of": 67,
-        "malwarebytes": false
+        "malwarebytes": true
       },
       "experimental": true
     }
