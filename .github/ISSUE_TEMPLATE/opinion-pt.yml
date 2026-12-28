@@ -19,6 +19,6 @@ body:
     id: version
     attributes:
       label: "Versão do jogo"
-      description: "Por exemplo: Beta 0.2"
+      description: "Por exemplo: Beta 0.2.1"
     validations:
       required: false
